@@ -35,6 +35,7 @@
 ## التدقيق والتحقق
 - [حالة التدقيق والتحقق](verification/VERIFICATION_STATUS.md)
 - [التدقيق النهائي لـLayer 5](verification/LAYER5_FINAL_AUDIT.md)
+- [تقرير ITP-01 الأولي](verification/ITP-01_PRELIMINARY_VERIFICATION_REPORT.md)
 - [فهرس سيناريوهات ITP-02](verification/ITP-02_SCENARIO_CATALOG.md)
 
 ## مبدأ التوثيق
