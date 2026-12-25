@@ -13,7 +13,7 @@
 
 | المخرج | مسار GitHub | حالة النقل |
 |---|---|---|
-| Master Project Register | `docs/governance/MASTER_PROJECT_REGISTER.md` | إصدار 0.4 منشور؛ المطابقة التاريخية مستمرة |
+| Master Project Register | `docs/governance/MASTER_PROJECT_REGISTER.md` | إصدار 0.6 منشور؛ المطابقة التاريخية مستمرة |
 | Cross-Reference Map | `docs/governance/CROSS_REFERENCE_MAP.md` | إصدار 0.2 منشور؛ العلاقات الوظيفية موثقة، ومصفوفة الأدبيات التفصيلية مستمرة |
 | Vision & Analysis Brief | `docs/governance/VISION_ANALYSIS_BRIEF.md` | إصدار 0.2 منشور؛ المطابقة التاريخية مستمرة |
 | Internal Review Checklist | `docs/governance/INTERNAL_REVIEW_CHECKLIST.md` | إصدار 0.2 منشور؛ المطابقة التاريخية مستمرة |
