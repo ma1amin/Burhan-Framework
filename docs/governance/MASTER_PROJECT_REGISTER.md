@@ -40,7 +40,7 @@
 
 | ID | السجل | الملف | حالة المستودع |
 |---|---|---|---|
-| GOV-01 | Master Project Register | MASTER_PROJECT_REGISTER.md | الإصدار 0.5 |
+| GOV-01 | Master Project Register | MASTER_PROJECT_REGISTER.md | الإصدار 0.6 |
 | GOV-02 | Cross-Reference Map | CROSS_REFERENCE_MAP.md | الإصدار 0.2 |
 | GOV-03 | Vision & Analysis Brief | VISION_ANALYSIS_BRIEF.md | الإصدار 0.2 |
 | GOV-04 | Internal Review Checklist | INTERNAL_REVIEW_CHECKLIST.md | الإصدار 0.2 |
