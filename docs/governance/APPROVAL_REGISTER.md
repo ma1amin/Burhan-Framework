@@ -1,12 +1,12 @@
 # سجل الاعتمادات | Approval Register
 
 **معرّف السجل:** APR-001  
-**الإصدار:** 0.1  
-**الحالة:** نقل تأسيسي للاعتمادات المعروفة من سجل العمل السابق، ويحتاج إلى استكمال إحالات الرسائل التفصيلية.
+**الإصدار:** 0.2  
+**الحالة:** سجل تجميعي للاعتمادات المعروفة في سجل المشروع السابق.
 
 ## 1. الغرض
 
-يوثق هذا السجل ما اعتمد في تطوير إطار بُرهان، ويفصل بين اعتماد التصميم، وإعداد الاختبارات، والتنفيذ الفعلي، والتحقق التجريبي. لا يُعد وجود بند في هذا السجل دليلاً على التنفيذ العملي ما لم يذكر ذلك مع دليل.
+يوثق هذا السجل ما اعتمد في تطوير إطار بُرهان، ويفصل بين اعتماد التصميم وإعداد الاختبارات والتنفيذ الفعلي والتحقق التجريبي.
 
 ## 2. اعتماد الطبقات الوظيفية
 
@@ -62,30 +62,42 @@
 
 | ID | المخرج | الحالة | حدود الاعتماد |
 |---|---|---|---|
-| APR-AUD | Layer 5 | Final Structural & Traceability Audit | Seven preliminary audit reviews approved | مراجعات مفاهيمية ووظيفية، وليست اختبارات تنفيذية |
+| APR-AUD | Layer 5 | Final Structural & Traceability Audit | Seven preliminary audit reviews approved | مراجعات مفاهيمية ووظيفية وليست اختبارات تنفيذية |
 | APR-ITP01 | ITP-01 | Record Structure & Ownership Verification | Protocol and preliminary reviews approved | Field-level verification remains Blocked |
 | APR-ITP02 | ITP-02 | Cross-Functional Integration Testing | Nine test packages prepared and approved | 172 scenarios and 163 acceptance criteria; execution Not Tested |
 | APR-ITP03 | ITP-03 | Cross-Layer Traceability Testing | Planned | Detailed scenario preparation paused |
 
-## 5. قرارات تصميمية معتمدة مرتبطة بالطبقات
+## 5. قرارات تصميمية معتمدة
 
 - فصل Decision Outcome عن Authorization Status.
-- اعتماد ستة Decision Outcomes: Proceed, Proceed with Conditions, Iterate, Pivot, Hold, Stop.
-- اعتماد حالات Authorization Status: Approved, Approved with Conditions, Returned for Revision, Rejected, Deferred, Escalated.
+- اعتماد Decision Outcomes: Proceed, Proceed with Conditions, Iterate, Pivot, Hold, Stop.
+- اعتماد Authorization Status: Approved, Approved with Conditions, Returned for Revision, Rejected, Deferred, Escalated.
 - L5-F06 يصدر توصية إعادة تقييم ولا يعتمد تغيير القرار.
 - Layer 4 تظل الجهة المخولة بتحليل القرار اللاحق واعتماده.
 - Layer 5 تستقبل جميع النتائج المعتمدة، بما فيها القرارات التي لا يبدأ عنها تنفيذ.
 - لا تنتقل ملكية السجل المصدر لمجرد انتقال القرار إلى وظيفة أخرى.
-- إعادة التقييم تعيد فتح الأجزاء المتأثرة فقط ما لم يبرر الدليل نطاقاً أوسع.
+- إعادة التقييم تفتح الأجزاء المتأثرة فقط ما لم يبرر الدليل نطاقاً أوسع.
 - Lifecycle Closure منفصل عن Outstanding Obligations Closure.
-- الدروس المحددة تختلف عن الدروس المتحقق منها والمعرفة المعتمدة.
-- لا تُسجل الاختبارات Pass دون دليل تنفيذ.
+- Feedback منفصلة عن Lessons، والدروس المتحقق منها منفصلة عن المعرفة المعتمدة.
+- لا تسجل الاختبارات Pass دون دليل تنفيذ.
 
-## 6. قرار معتمد بشأن مخرجات Layer 4
+## 6. قرار تسمية مخرج Layer 4
 
 تم تغيير تسمية مخرج L4-F04 وR12 من **Authorized Decision Handover Package** إلى **Authorization & Approval Package**، لتمييزه عن حزمة التسليم النهائية التي يعدها L4-F05.
 
-## 7. عناصر لم تعتمد بعد
+## 7. مخرجات منقولة إلى GitHub
+
+هذه ملفات كتالوج وتوثيق تجميعي، ولا تعني نقل المواصفات التفصيلية كاملة:
+- `docs/framework/layer-1/L1_FUNCTION_CATALOG.md`
+- `docs/framework/layer-2/L2_FUNCTION_CATALOG.md`
+- `docs/framework/layer-3/L3_FUNCTION_CATALOG.md`
+- `docs/framework/layer-4/L4_FUNCTION_CATALOG.md`
+- `docs/framework/layer-5/L5_FUNCTION_AND_RECORD_CATALOG.md`
+- `docs/framework/layer-5/L5_INTEGRATED_FUNCTIONAL_REVIEW.md`
+- `docs/verification/LAYER5_FINAL_AUDIT.md`
+- `docs/verification/ITP-02_SCENARIO_CATALOG.md`
+
+## 8. عناصر لم تعتمد بعد
 
 - قيم Lifecycle Status المقترحة: Registered, Active, Under Monitoring, Under Reassessment, Suspended, Pending Closure, Closed.
 - قواعد انتقال Lifecycle Status.
@@ -94,6 +106,6 @@
 - صلاحية الإطار التجريبية أو فعاليته.
 - الادعاء النهائي بالفجوة البحثية أو الجدة.
 
-## 8. متطلبات استكمال سجل الاعتماد
+## 9. استكمال السجل
 
-عند نقل أي اعتماد تفصيلي، يضاف مرجع المحادثة أو الرسالة، وتاريخ الاعتماد، والإصدار، ونطاق الاعتماد، وأي تعديلات لاحقة. إذا تعذر تحديد تاريخ أو نص الاعتماد بدقة، تترك الخانة غير محسومة بدلاً من التخمين.
+عند نقل أي اعتماد تفصيلي، يضاف مرجع المحادثة أو الرسالة وتاريخ الاعتماد والإصدار ونطاق الاعتماد وأي تعديلات لاحقة. إذا تعذر تحديد التاريخ أو النص بدقة، تترك الخانة غير محسومة بدلاً من التخمين.
