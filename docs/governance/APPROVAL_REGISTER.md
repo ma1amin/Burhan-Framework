@@ -1,0 +1,99 @@
+# سجل الاعتمادات | Approval Register
+
+**معرّف السجل:** APR-001  
+**الإصدار:** 0.1  
+**الحالة:** نقل تأسيسي للاعتمادات المعروفة من سجل العمل السابق، ويحتاج إلى استكمال إحالات الرسائل التفصيلية.
+
+## 1. الغرض
+
+يوثق هذا السجل ما اعتمد في تطوير إطار بُرهان، ويفصل بين اعتماد التصميم، وإعداد الاختبارات، والتنفيذ الفعلي، والتحقق التجريبي. لا يُعد وجود بند في هذا السجل دليلاً على التنفيذ العملي ما لم يذكر ذلك مع دليل.
+
+## 2. اعتماد الطبقات الوظيفية
+
+| ID | المخرج | الحالة المعتمدة | نطاق الاعتماد |
+|---|---|---|---|
+| APR-L1 | Layer 1 | Problem & Opportunity Foundation | Specification v1.0 Approved | Research Traceability Completed | Closed | الوظائف الست |
+| APR-L2 | Layer 2 | Solution & Feasibility Assessment | Integrated Specification Approved | Closed | الوظائف الخمس |
+| APR-L3 | Layer 3 | Evidence & Validation Engine | Five Functional Specifications v1.0 Approved | Closed | الوظائف الخمس |
+| APR-L4 | Layer 4 | Decision Assessment | Five Functions Approved & Closed | Integrated Functional Review Approved | الوظائف الخمس |
+| APR-L5 | Layer 5 | Decision Tracking & Reassessment | Seven Functional Specifications v1.0 Approved & Closed | Integrated Functional Specification v1.0 Approved | الوظائف السبع |
+
+## 3. الوظائف المعتمدة
+
+### Layer 1
+- L1-F01 | Problem Identification
+- L1-F02 | Problem Structuring
+- L1-F03 | Context & Environment Analysis
+- L1-F04 | Stakeholder & Customer Understanding
+- L1-F05 | Root Cause Analysis
+- L1-F06 | Opportunity Assessment
+
+### Layer 2
+- L2-F01 | Solution & Innovation Design
+- L2-F02 | Solution Validation
+- L2-F03 | Business Model Design
+- L2-F04 | Business Model Validation
+- L2-F05 | Feasibility & Viability Assessment
+
+### Layer 3
+- L3-F01 | Evidence Mapping & Structuring
+- L3-F02 | Evidence Quality Appraisal
+- L3-F03 | Evidence Synthesis & Consistency Assessment
+- L3-F04 | Evidence Strength & Sufficiency Assessment
+- L3-F05 | Uncertainty & Confidence Assessment
+
+### Layer 4
+- L4-F01 | Decision Criteria & Thresholds
+- L4-F02 | Integrated Assessment
+- L4-F03 | Decision Analysis & Determination
+- L4-F04 | Decision Governance & Authorization
+- L4-F05 | Decision Documentation & Handover
+
+### Layer 5
+- L5-F01 | Decision Implementation Tracking
+- L5-F02 | Conditions & Commitments Monitoring
+- L5-F03 | Decision Performance & Outcome Monitoring
+- L5-F04 | Deviation & Change Detection
+- L5-F05 | Reassessment Trigger Management
+- L5-F06 | Decision Reassessment
+- L5-F07 | Decision Lifecycle & Feedback Management
+
+## 4. اعتمادات التدقيق والمراجعة
+
+| ID | المخرج | الحالة | حدود الاعتماد |
+|---|---|---|---|
+| APR-AUD | Layer 5 | Final Structural & Traceability Audit | Seven preliminary audit reviews approved | مراجعات مفاهيمية ووظيفية، وليست اختبارات تنفيذية |
+| APR-ITP01 | ITP-01 | Record Structure & Ownership Verification | Protocol and preliminary reviews approved | Field-level verification remains Blocked |
+| APR-ITP02 | ITP-02 | Cross-Functional Integration Testing | Nine test packages prepared and approved | 172 scenarios and 163 acceptance criteria; execution Not Tested |
+| APR-ITP03 | ITP-03 | Cross-Layer Traceability Testing | Planned | Detailed scenario preparation paused |
+
+## 5. قرارات تصميمية معتمدة مرتبطة بالطبقات
+
+- فصل Decision Outcome عن Authorization Status.
+- اعتماد ستة Decision Outcomes: Proceed, Proceed with Conditions, Iterate, Pivot, Hold, Stop.
+- اعتماد حالات Authorization Status: Approved, Approved with Conditions, Returned for Revision, Rejected, Deferred, Escalated.
+- L5-F06 يصدر توصية إعادة تقييم ولا يعتمد تغيير القرار.
+- Layer 4 تظل الجهة المخولة بتحليل القرار اللاحق واعتماده.
+- Layer 5 تستقبل جميع النتائج المعتمدة، بما فيها القرارات التي لا يبدأ عنها تنفيذ.
+- لا تنتقل ملكية السجل المصدر لمجرد انتقال القرار إلى وظيفة أخرى.
+- إعادة التقييم تعيد فتح الأجزاء المتأثرة فقط ما لم يبرر الدليل نطاقاً أوسع.
+- Lifecycle Closure منفصل عن Outstanding Obligations Closure.
+- الدروس المحددة تختلف عن الدروس المتحقق منها والمعرفة المعتمدة.
+- لا تُسجل الاختبارات Pass دون دليل تنفيذ.
+
+## 6. قرار معتمد بشأن مخرجات Layer 4
+
+تم تغيير تسمية مخرج L4-F04 وR12 من **Authorized Decision Handover Package** إلى **Authorization & Approval Package**، لتمييزه عن حزمة التسليم النهائية التي يعدها L4-F05.
+
+## 7. عناصر لم تعتمد بعد
+
+- قيم Lifecycle Status المقترحة: Registered, Active, Under Monitoring, Under Reassessment, Suspended, Pending Closure, Closed.
+- قواعد انتقال Lifecycle Status.
+- الأوزان والدرجات العامة للمعايير.
+- نتائج الاختبارات العملية.
+- صلاحية الإطار التجريبية أو فعاليته.
+- الادعاء النهائي بالفجوة البحثية أو الجدة.
+
+## 8. متطلبات استكمال سجل الاعتماد
+
+عند نقل أي اعتماد تفصيلي، يضاف مرجع المحادثة أو الرسالة، وتاريخ الاعتماد، والإصدار، ونطاق الاعتماد، وأي تعديلات لاحقة. إذا تعذر تحديد تاريخ أو نص الاعتماد بدقة، تترك الخانة غير محسومة بدلاً من التخمين.
