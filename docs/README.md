@@ -13,6 +13,12 @@
 
 ## الإطار
 - [معمارية إطار بُرهان](framework/FRAMEWORK_ARCHITECTURE.md)
+- [Layer 1 Function Catalog](framework/layer-1/L1_FUNCTION_CATALOG.md)
+- [Layer 2 Function Catalog](framework/layer-2/L2_FUNCTION_CATALOG.md)
+- [Layer 3 Function Catalog](framework/layer-3/L3_FUNCTION_CATALOG.md)
+- [Layer 4 Function Catalog](framework/layer-4/L4_FUNCTION_CATALOG.md)
+- [Layer 5 Function & Record Catalog](framework/layer-5/L5_FUNCTION_AND_RECORD_CATALOG.md)
+- [Layer 5 Integrated Functional Review](framework/layer-5/L5_INTEGRATED_FUNCTIONAL_REVIEW.md)
 
 ## الحوكمة والسجلات
 - [السجل الرئيسي للمشروع](governance/MASTER_PROJECT_REGISTER.md)
@@ -28,6 +34,8 @@
 
 ## التدقيق والتحقق
 - [حالة التدقيق والتحقق](verification/VERIFICATION_STATUS.md)
+- [التدقيق النهائي لـLayer 5](verification/LAYER5_FINAL_AUDIT.md)
+- [فهرس سيناريوهات ITP-02](verification/ITP-02_SCENARIO_CATALOG.md)
 
 ## مبدأ التوثيق
-المواصفات التي اعتمدت في محادثات المشروع لا تصبح مستعادة في المستودع إلا بعد نقل نصها ومطابقته. الملخصات المعمارية لا تحل محل المواصفات التفصيلية.
+المواصفات التي اعتمدت في محادثات المشروع لا تصبح مستعادة في المستودع إلا بعد نقل نصها ومطابقته. الكتالوجات والملخصات لا تحل محل المواصفات التفصيلية.
