@@ -1,7 +1,7 @@
 # السجل الرئيسي للمشروع | Master Project Register
 
 **معرّف السجل:** MPR-001  
-**الإصدار:** 0.5  
+**الإصدار:** 0.6  
 **تاريخ التحديث:** 2026-12-25  
 **الحالة:** السجل المركزي للمستودع؛ مطابقة المخرجات التاريخية التفصيلية ما زالت مستمرة.
 
@@ -49,11 +49,13 @@
 | GOV-07 | Approval Register | APPROVAL_REGISTER.md | الإصدار 0.2 |
 | GOV-08 | Decision Log | DECISION_LOG.md | الإصدار 0.1 |
 | GOV-09 | Records & Governance Index | RECORDS_AND_GOVERNANCE.md | الإصدار 0.1 |
-| GOV-10 | Chat-to-Repository Migration Index | CHAT_TO_REPOSITORY_MIGRATION_INDEX.md | الإصدار 0.3 |
+| GOV-10 | Chat-to-Repository Migration Index | CHAT_TO_REPOSITORY_MIGRATION_INDEX.md | الإصدار 0.4 |
+| GOV-11 | Layer 1 Specification Recovery Register | LAYER1_SPECIFICATION_RECOVERY_REGISTER.md | الإصدار 0.1 |
 
 ## 5. كتالوجات الطبقات
 
 - Layer 1: `docs/framework/layer-1/L1_FUNCTION_CATALOG.md`.
+- Layer 1 Specification Recovery: `docs/governance/LAYER1_SPECIFICATION_RECOVERY_REGISTER.md` (tracking only; original functional specifications are not reproduced in this register).
 - Layer 2: `docs/framework/layer-2/L2_FUNCTION_CATALOG.md`.
 - Layer 3: `docs/framework/layer-3/L3_FUNCTION_CATALOG.md`.
 - Layer 4: `docs/framework/layer-4/L4_FUNCTION_CATALOG.md`.
