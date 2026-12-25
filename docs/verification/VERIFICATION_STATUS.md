@@ -78,3 +78,10 @@
 - Not Applicable: بعد تبرير موثق لعدم انطباقه.
 
 لا توجد في هذا السجل نتائج تنفيذ أو تحقق تجريبي.
+
+
+## Repository migration references
+
+- `docs/verification/LAYER5_FINAL_AUDIT.md`: consolidated preliminary AUD-01 to AUD-07 review.
+- `docs/verification/ITP-01_PRELIMINARY_VERIFICATION_REPORT.md`: seven preliminary function-level reviews; field-level verification Blocked.
+- `docs/verification/ITP-02_SCENARIO_CATALOG.md`: all 172 prepared test scenarios and the package-level acceptance-criteria counts; execution Not Tested.
