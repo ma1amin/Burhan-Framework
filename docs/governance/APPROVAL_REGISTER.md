@@ -1,7 +1,7 @@
 # سجل الاعتمادات | Approval Register
 
 **معرّف السجل:** APR-001  
-**الإصدار:** 0.2  
+**الإصدار:** 0.3  
 **الحالة:** سجل تجميعي للاعتمادات المعروفة في سجل المشروع السابق.
 
 ## 1. الغرض
@@ -95,6 +95,7 @@
 - `docs/framework/layer-5/L5_FUNCTION_AND_RECORD_CATALOG.md`
 - `docs/framework/layer-5/L5_INTEGRATED_FUNCTIONAL_REVIEW.md`
 - `docs/verification/LAYER5_FINAL_AUDIT.md`
+- `docs/verification/ITP-01_PRELIMINARY_VERIFICATION_REPORT.md`
 - `docs/verification/ITP-02_SCENARIO_CATALOG.md`
 
 ## 8. عناصر لم تعتمد بعد
