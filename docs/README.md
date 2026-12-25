@@ -27,6 +27,7 @@
 - [قائمة المراجعة الداخلية](governance/INTERNAL_REVIEW_CHECKLIST.md)
 - [قاعدة المعرفة للمراجعة الوقائية](governance/PREVENTIVE_REVIEW_KNOWLEDGE_BASE.md)
 - [سجل استعادة السجلات](governance/REGISTER_RECOVERY_LOG.md)
+- [سجل استعادة المواصفات التفصيلية لـLayer 1](governance/LAYER1_SPECIFICATION_RECOVERY_REGISTER.md)
 - [فهرس نقل المحادثات إلى المستودع](governance/CHAT_TO_REPOSITORY_MIGRATION_INDEX.md)
 - [سجل الاعتمادات](governance/APPROVAL_REGISTER.md)
 - [سجل القرارات](governance/DECISION_LOG.md)
