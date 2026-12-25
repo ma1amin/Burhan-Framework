@@ -1,0 +1,20 @@
+# Operating systems
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.orig
+*~
+
+# Private local material (keep approved project documents in the repository)
+_private/
+_local-notes/
