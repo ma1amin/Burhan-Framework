@@ -92,6 +92,7 @@
 - `docs/framework/layer-1/L1_INTEGRATED_FUNCTIONAL_SPECIFICATION_v1.0.md`
 - `docs/framework/layer-1/L1_RESEARCH_VERIFICATION_TRACEABILITY_v1.0.md`
 - `docs/framework/layer-2/L2_FUNCTION_CATALOG.md`
+- `docs/framework/layer-2/L2_INTEGRATED_FUNCTIONAL_SPECIFICATION_v1.0.md`
 - `docs/framework/layer-3/L3_FUNCTION_CATALOG.md`
 - `docs/framework/layer-4/L4_FUNCTION_CATALOG.md`
 - `docs/framework/layer-5/L5_FUNCTION_AND_RECORD_CATALOG.md`
@@ -113,6 +114,10 @@
 
 الاعتماد التاريخي لـLayer 1 محفوظ كما ورد في سجل المحادثة: **Functional Specification v1.0 Approved** بتاريخ 21 ديسمبر 2026، ثم **Research Traceability Completed** و**Layer Closed**. تم نقل المواصفة المتكاملة وتقرير التحقق البحثي إلى GitHub في الملفين المشار إليهما في القسم 7. لا يثبت المصدر وجود ست وثائق مستقلة لكل وظيفة؛ المنقول هو المواصفة المتكاملة على مستوى الطبقة، وتشمل الوظائف الست وحدودها ومخرجاتها وضوابطها.
 
-## 10. استكمال السجل
+## 10. استعادة مواصفة Layer 2
+
+يسجل مصدر المحادثة اعتماد **Layer 2 | Part 2: Solution & Feasibility Assessment** بصيغتها المتكاملة v1.0، مع خمس وظائف أساسية وستة أقسام معتمدة، واكتمال Research Verification مع الاحتفاظ بأربع ملاحظات توثيقية. الحالة المسجلة: **Approved and Closed**. نُقلت المواصفة إلى `docs/framework/layer-2/L2_INTEGRATED_FUNCTIONAL_SPECIFICATION_v1.0.md`.
+
+## 11. استكمال السجل
 
 عند نقل أي اعتماد تفصيلي، يضاف مرجع المحادثة أو الرسالة وتاريخ الاعتماد والإصدار ونطاق الاعتماد وأي تعديلات لاحقة. إذا تعذر تحديد التاريخ أو النص بدقة، تترك الخانة غير محسومة بدلاً من التخمين.
