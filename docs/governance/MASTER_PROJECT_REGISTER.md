@@ -1,7 +1,7 @@
 # السجل الرئيسي للمشروع | Master Project Register
 
 **معرّف السجل:** MPR-001  
-**الإصدار:** 0.9  
+**الإصدار:** 1.0  
 **تاريخ التحديث:** 2026-12-26  
 **الحالة:** السجل المركزي للمستودع؛ مطابقة المخرجات التاريخية التفصيلية ما زالت مستمرة.
 
@@ -22,7 +22,7 @@
 | MPR-01 | تعريف المشروع والسؤال الحاكم | محدد في توجيه المشروع | موثق في README وVAB | استمرار المطابقة مع النص المعتمد |
 | MPR-02 | Layer 1 \| Part 1: Problem & Opportunity Foundation | مواصفة متكاملة v1.0 معتمدة ومغلقة؛ Research Traceability Completed | المواصفة المتكاملة وتقرير التحقق البحثي والكتالوج منشورة؛ مطابقة المراجع الببليوغرافية مستمرة | استكمال مطابقة RG-03 وRG-04 ثم الانتقال إلى Layer 2 \| Part 2 |
 | MPR-03 | Layer 2 \| Part 2: Solution & Feasibility Assessment | مواصفة متكاملة v1.0 معتمدة ومغلقة؛ Research Verification Completed مع أربع ملاحظات توثيقية محفوظة | المواصفة المتكاملة والكتالوج منشوران؛ مطابقة المراجع والملاحظات الأربع مستمرة | استكمال مطابقة RG-03 وRG-04 ثم الانتقال إلى Layer 3 |
-| MPR-04 | Layer 3: Evidence & Validation Engine | خمس مواصفات وظيفية v1.0 معتمدة ومغلقة؛ مراجعة معمارية أولية معتمدة | المواصفات الخمس والمراجعة المعمارية الأولية منشورة؛ مسودة المراجعة التكاملية v0.1 منشورة وبانتظار الاعتماد | حسم قرارات التكامل واعتماد المراجعة النهائية قبل الانتقال إلى Layer 4 |
+| MPR-04 | Layer 3: Evidence & Validation Engine | خمس مواصفات وظيفية v1.0 ومراجعة تكاملية v1.0 معتمدة ومغلقة؛ مراجعة معمارية أولية معتمدة | المواصفات الخمس والمراجعتان المعمارية والتكاملية النهائية منشورة | استكمال استعادة مواصفات Layer 4 التفصيلية ومطابقتها |
 | MPR-05 | Layer 4 | خمس وظائف ومراجعة تكاملية معتمدة | كتالوج الوظائف والقرارات الرئيسية منشور | نقل المواصفات التفصيلية ومخرجات التكامل |
 | MPR-06 | Layer 5 | سبع مواصفات وظيفية ومواصفة تكاملية v1.0 معتمدة ومغلقة | كتالوج الوظائف والسجلات والمراجعة التكاملية منشورة | نقل المواصفات التفصيلية |
 | MPR-07 | Layer 5 Final Structural & Traceability Audit | سبع مراجعات أولية معتمدة | تقرير AUD-01 إلى AUD-07 منشور | استكمال التحقق العملي عند توفر البيانات |
@@ -40,16 +40,16 @@
 
 | ID | السجل | الملف | حالة المستودع |
 |---|---|---|---|
-| GOV-01 | Master Project Register | MASTER_PROJECT_REGISTER.md | الإصدار 0.9 |
+| GOV-01 | Master Project Register | MASTER_PROJECT_REGISTER.md | الإصدار 1.0 |
 | GOV-02 | Cross-Reference Map | CROSS_REFERENCE_MAP.md | الإصدار 0.2 |
 | GOV-03 | Vision & Analysis Brief | VISION_ANALYSIS_BRIEF.md | الإصدار 0.2 |
 | GOV-04 | Internal Review Checklist | INTERNAL_REVIEW_CHECKLIST.md | الإصدار 0.2 |
 | GOV-05 | Preventive Review Knowledge Base | PREVENTIVE_REVIEW_KNOWLEDGE_BASE.md | الإصدار 0.2 |
-| GOV-06 | Register Recovery Log | REGISTER_RECOVERY_LOG.md | الإصدار 0.7 |
-| GOV-07 | Approval Register | APPROVAL_REGISTER.md | الإصدار 0.5 |
+| GOV-06 | Register Recovery Log | REGISTER_RECOVERY_LOG.md | الإصدار 0.9 |
+| GOV-07 | Approval Register | APPROVAL_REGISTER.md | الإصدار 0.6 |
 | GOV-08 | Decision Log | DECISION_LOG.md | الإصدار 0.1 |
 | GOV-09 | Records & Governance Index | RECORDS_AND_GOVERNANCE.md | الإصدار 0.1 |
-| GOV-10 | Chat-to-Repository Migration Index | CHAT_TO_REPOSITORY_MIGRATION_INDEX.md | الإصدار 0.7 |
+| GOV-10 | Chat-to-Repository Migration Index | CHAT_TO_REPOSITORY_MIGRATION_INDEX.md | الإصدار 0.9 |
 | GOV-11 | Layer 1 Specification Recovery Register | LAYER1_SPECIFICATION_RECOVERY_REGISTER.md | الإصدار 0.2 |
 
 ## 5. كتالوجات الطبقات
@@ -63,7 +63,8 @@
 - Layer 3: `docs/framework/layer-3/L3_FUNCTION_CATALOG.md`.
 - Layer 3 | L3-F01 through L3-F05: five approved v1.0 functional specifications under `docs/framework/layer-3/`.
 - Layer 3 Preliminary Architectural Review: `docs/framework/layer-3/L3_PRELIMINARY_ARCHITECTURAL_REVIEW.md`.
-- Layer 3 Integrated Functional Review Draft v0.1: `docs/framework/layer-3/L3_INTEGRATED_FUNCTIONAL_REVIEW_DRAFT_v0.1.md` (pending approval).
+- Layer 3 Integrated Functional Review v1.0: `docs/framework/layer-3/L3_INTEGRATED_FUNCTIONAL_REVIEW_v1.0.md` (Approved & Closed).
+- Historical Layer 3 Integrated Functional Review Draft v0.1: `docs/framework/layer-3/L3_INTEGRATED_FUNCTIONAL_REVIEW_DRAFT_v0.1.md`.
 - Layer 4: `docs/framework/layer-4/L4_FUNCTION_CATALOG.md`.
 - Layer 5: `docs/framework/layer-5/L5_FUNCTION_AND_RECORD_CATALOG.md`.
 - Layer 5 Integrated Review: `docs/framework/layer-5/L5_INTEGRATED_FUNCTIONAL_REVIEW.md`.
