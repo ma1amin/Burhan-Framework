@@ -1,7 +1,7 @@
 # سجل استعادة السجلات | Register Recovery Log
 
 **معرّف السجل:** RRL-001  
-**الإصدار:** 0.9  
+**الإصدار:** 1.0  
 **تاريخ التحديث:** 2026-12-26  
 **الحالة:** مفتوح.
 
@@ -42,7 +42,7 @@
 | المخرج | الملف | حالة النقل |
 |---|---|---|
 | Approval Register | APPROVAL_REGISTER.md | إصدار 0.6 منشور؛ تجميع الاعتمادات المعروفة |
-| Decision Log | DECISION_LOG.md | تجميع تأسيسي للقرارات المعروفة |
+| Decision Log | DECISION_LOG.md | إصدار 0.2 منشور؛ يتضمن DEC-021 لاعتماد مراجعة Layer 3 التكاملية |
 | Records & Governance Index | RECORDS_AND_GOVERNANCE.md | فهرس حوكمة تأسيسي |
 | Chat-to-Repository Migration Index | CHAT_TO_REPOSITORY_MIGRATION_INDEX.md | فهرس متابعة النقل |
 | Framework Architecture | FRAMEWORK_ARCHITECTURE.md | معمارية عامة للطبقات الخمس |
@@ -52,6 +52,7 @@
 | Layer 2 Integrated Functional Specification | layer-2/L2_INTEGRATED_FUNCTIONAL_SPECIFICATION_v1.0.md | v1.0 Approved and Closed؛ نص المصدر مستعاد مع أربع ملاحظات توثيقية محفوظة |
 | Layer 3 Functional Specifications | layer-3/L3-F01 through L3-F05 | خمس مواصفات v1.0 معتمدة ومغلقة؛ نصوص المصدر والمراجعات واعتماداتها مستعادة |
 | Layer 3 Preliminary Architectural Review | layer-3/L3_PRELIMINARY_ARCHITECTURAL_REVIEW.md | مراجعة معمارية أولية معتمدة؛ المراجعة التكاملية النهائية للمحرك تبقى مفتوحة |
+| Layer 3 Integrated Functional Review | layer-3/L3_INTEGRATED_FUNCTIONAL_REVIEW_v1.0.md | v1.0 Approved & Closed بتاريخ 2026-12-26؛ ثمانية ضوابط تكاملية معتمدة |
 | Layer 3 Integrated Functional Review | layer-3/L3_INTEGRATED_FUNCTIONAL_REVIEW_v1.0.md | v1.0 Approved & Closed بتاريخ 2026-12-26؛ ثمانية ضوابط تكاملية معتمدة |
 | Layer 3 Integrated Functional Review Draft | layer-3/L3_INTEGRATED_FUNCTIONAL_REVIEW_DRAFT_v0.1.md | مسودة تاريخية محفوظة؛ استبدلتها النسخة v1.0 المعتمدة |
 | Layer 1 Specification Recovery Register | LAYER1_SPECIFICATION_RECOVERY_REGISTER.md | إصدار 0.2 منشور؛ المواصفة المتكاملة وتقرير التحقق البحثي مستعادان من سجل المحادثة الكامل |
