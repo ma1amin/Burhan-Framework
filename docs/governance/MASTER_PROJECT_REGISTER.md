@@ -1,8 +1,8 @@
 # السجل الرئيسي للمشروع | Master Project Register
 
 **معرّف السجل:** MPR-001  
-**الإصدار:** 0.6  
-**تاريخ التحديث:** 2026-12-25  
+**الإصدار:** 0.7  
+**تاريخ التحديث:** 2026-12-26  
 **الحالة:** السجل المركزي للمستودع؛ مطابقة المخرجات التاريخية التفصيلية ما زالت مستمرة.
 
 ## 1. غرض السجل
@@ -40,22 +40,24 @@
 
 | ID | السجل | الملف | حالة المستودع |
 |---|---|---|---|
-| GOV-01 | Master Project Register | MASTER_PROJECT_REGISTER.md | الإصدار 0.6 |
+| GOV-01 | Master Project Register | MASTER_PROJECT_REGISTER.md | الإصدار 0.7 |
 | GOV-02 | Cross-Reference Map | CROSS_REFERENCE_MAP.md | الإصدار 0.2 |
 | GOV-03 | Vision & Analysis Brief | VISION_ANALYSIS_BRIEF.md | الإصدار 0.2 |
 | GOV-04 | Internal Review Checklist | INTERNAL_REVIEW_CHECKLIST.md | الإصدار 0.2 |
 | GOV-05 | Preventive Review Knowledge Base | PREVENTIVE_REVIEW_KNOWLEDGE_BASE.md | الإصدار 0.2 |
 | GOV-06 | Register Recovery Log | REGISTER_RECOVERY_LOG.md | الإصدار 0.3 |
-| GOV-07 | Approval Register | APPROVAL_REGISTER.md | الإصدار 0.2 |
+| GOV-07 | Approval Register | APPROVAL_REGISTER.md | الإصدار 0.4 |
 | GOV-08 | Decision Log | DECISION_LOG.md | الإصدار 0.1 |
 | GOV-09 | Records & Governance Index | RECORDS_AND_GOVERNANCE.md | الإصدار 0.1 |
-| GOV-10 | Chat-to-Repository Migration Index | CHAT_TO_REPOSITORY_MIGRATION_INDEX.md | الإصدار 0.4 |
-| GOV-11 | Layer 1 Specification Recovery Register | LAYER1_SPECIFICATION_RECOVERY_REGISTER.md | الإصدار 0.1 |
+| GOV-10 | Chat-to-Repository Migration Index | CHAT_TO_REPOSITORY_MIGRATION_INDEX.md | الإصدار 0.5 |
+| GOV-11 | Layer 1 Specification Recovery Register | LAYER1_SPECIFICATION_RECOVERY_REGISTER.md | الإصدار 0.2 |
 
 ## 5. كتالوجات الطبقات
 
-- Layer 1: `docs/framework/layer-1/L1_FUNCTION_CATALOG.md`.
-- Layer 1 Specification Recovery: `docs/governance/LAYER1_SPECIFICATION_RECOVERY_REGISTER.md` (tracking only; original functional specifications are not reproduced in this register).
+- Layer 1 | Part 1: `docs/framework/layer-1/L1_FUNCTION_CATALOG.md`.
+- Layer 1 Integrated Functional Specification v1.0: `docs/framework/layer-1/L1_INTEGRATED_FUNCTIONAL_SPECIFICATION_v1.0.md`.
+- Layer 1 Research Verification & Traceability v1.0: `docs/framework/layer-1/L1_RESEARCH_VERIFICATION_TRACEABILITY_v1.0.md`.
+- Layer 1 specification recovery and source reconciliation: `docs/governance/LAYER1_SPECIFICATION_RECOVERY_REGISTER.md`.
 - Layer 2: `docs/framework/layer-2/L2_FUNCTION_CATALOG.md`.
 - Layer 3: `docs/framework/layer-3/L3_FUNCTION_CATALOG.md`.
 - Layer 4: `docs/framework/layer-4/L4_FUNCTION_CATALOG.md`.
