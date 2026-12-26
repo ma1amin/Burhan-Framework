@@ -20,8 +20,8 @@
 | ID | المسار / المخرج | الحالة المعروفة من سجل العمل | حالة التوثيق في GitHub | الإجراء التالي |
 |---|---|---|---|---|
 | MPR-01 | تعريف المشروع والسؤال الحاكم | محدد في توجيه المشروع | موثق في README وVAB | استمرار المطابقة مع النص المعتمد |
-| MPR-02 | Layer 1 | مواصفة v1.0 معتمدة ومغلقة؛ Research Traceability Completed | كتالوج الوظائف منشور | نقل المواصفات التفصيلية ومصفوفة التتبع |
-| MPR-03 | Layer 2 | مواصفة متكاملة معتمدة ومغلقة | كتالوج الوظائف والحدود منشور | نقل المواصفات التفصيلية |
+| MPR-02 | Layer 1 \\| Part 1: Problem & Opportunity Foundation | مواصفة متكاملة v1.0 معتمدة ومغلقة؛ Research Traceability Completed | المواصفة المتكاملة وتقرير التحقق البحثي والكتالوج منشورة؛ مطابقة المراجع الببليوغرافية مستمرة | استكمال مطابقة RG-03 وRG-04 ثم الانتقال إلى Layer 2 \\| Part 2 |
+| MPR-03 | Layer 2 \\| Part 2: Solution & Feasibility Assessment | مواصفة متكاملة v1.0 معتمدة ومغلقة؛ Research Verification Completed مع أربع ملاحظات توثيقية محفوظة | المواصفة المتكاملة والكتالوج منشوران؛ مطابقة المراجع والملاحظات الأربع مستمرة | استكمال مطابقة RG-03 وRG-04 ثم الانتقال إلى Layer 3 |
 | MPR-04 | Layer 3 | خمس مواصفات v1.0 معتمدة ومغلقة | كتالوج الوظائف منشور | نقل المواصفات التفصيلية |
 | MPR-05 | Layer 4 | خمس وظائف ومراجعة تكاملية معتمدة | كتالوج الوظائف والقرارات الرئيسية منشور | نقل المواصفات التفصيلية ومخرجات التكامل |
 | MPR-06 | Layer 5 | سبع مواصفات وظيفية ومواصفة تكاملية v1.0 معتمدة ومغلقة | كتالوج الوظائف والسجلات والمراجعة التكاملية منشورة | نقل المواصفات التفصيلية |
@@ -58,7 +58,8 @@
 - Layer 1 Integrated Functional Specification v1.0: `docs/framework/layer-1/L1_INTEGRATED_FUNCTIONAL_SPECIFICATION_v1.0.md`.
 - Layer 1 Research Verification & Traceability v1.0: `docs/framework/layer-1/L1_RESEARCH_VERIFICATION_TRACEABILITY_v1.0.md`.
 - Layer 1 specification recovery and source reconciliation: `docs/governance/LAYER1_SPECIFICATION_RECOVERY_REGISTER.md`.
-- Layer 2: `docs/framework/layer-2/L2_FUNCTION_CATALOG.md`.
+- Layer 2 | Part 2: `docs/framework/layer-2/L2_FUNCTION_CATALOG.md`.
+- Layer 2 Integrated Functional Specification v1.0: `docs/framework/layer-2/L2_INTEGRATED_FUNCTIONAL_SPECIFICATION_v1.0.md`.
 - Layer 3: `docs/framework/layer-3/L3_FUNCTION_CATALOG.md`.
 - Layer 4: `docs/framework/layer-4/L4_FUNCTION_CATALOG.md`.
 - Layer 5: `docs/framework/layer-5/L5_FUNCTION_AND_RECORD_CATALOG.md`.
