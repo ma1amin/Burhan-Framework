@@ -49,7 +49,7 @@
 | GOV-07 | Approval Register | APPROVAL_REGISTER.md | الإصدار 0.4 |
 | GOV-08 | Decision Log | DECISION_LOG.md | الإصدار 0.1 |
 | GOV-09 | Records & Governance Index | RECORDS_AND_GOVERNANCE.md | الإصدار 0.1 |
-| GOV-10 | Chat-to-Repository Migration Index | CHAT_TO_REPOSITORY_MIGRATION_INDEX.md | الإصدار 0.5 |
+| GOV-10 | Chat-to-Repository Migration Index | CHAT_TO_REPOSITORY_MIGRATION_INDEX.md | الإصدار 0.6 |
 | GOV-11 | Layer 1 Specification Recovery Register | LAYER1_SPECIFICATION_RECOVERY_REGISTER.md | الإصدار 0.2 |
 
 ## 5. كتالوجات الطبقات
