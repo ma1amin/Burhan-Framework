@@ -1,8 +1,9 @@
 # فهرس نقل مخرجات المحادثات إلى المستودع | Chat-to-Repository Migration Index
 
 **المعرف:** MRI-001  
-**الإصدار:** 0.4  
+**الإصدار:** 0.5  
 **تاريخ الإنشاء:** 2026-12-25  
+**آخر تحديث:** 2026-12-26  
 **الحالة:** قيد التنفيذ.
 
 ## 1. الغرض
@@ -28,7 +29,7 @@
 
 | المخرج | الحالة المعتمدة | حالة GitHub |
 |---|---|---|
-| Layer 1 | ست وظائف؛ Specification v1.0 Approved and Closed؛ Research Traceability Completed | كتالوج الوظائف منشور؛ المواصفات التفصيلية لم تنقل |
+| Layer 1 \| Part 1 | ست وظائف؛ Integrated Functional Specification v1.0 Approved and Closed؛ Research Traceability Completed | المواصفة المتكاملة وتقرير التحقق البحثي والكتالوج منشورة؛ مطابقة بيانات المراجع مستمرة |
 | Layer 2 | خمس وظائف؛ Integrated Specification Approved and Closed | كتالوج الوظائف والحدود منشور؛ المواصفات التفصيلية لم تنقل |
 | Layer 3 | خمس وظائف؛ المواصفات v1.0 Approved and Closed | كتالوج الوظائف والحدود منشور؛ المواصفات التفصيلية لم تنقل |
 | Layer 4 | خمس وظائف؛ Integrated Functional Review Approved and Closed | كتالوج الوظائف والقرارات الرئيسية منشور؛ المواصفات التفصيلية لم تنقل |
@@ -36,7 +37,7 @@
 
 ### 3.1 استعادة المواصفات التفصيلية لـLayer 1
 
-أُضيف سجل `docs/governance/LAYER1_SPECIFICATION_RECOVERY_REGISTER.md` لمتابعة استعادة النصوص الأصلية للوظائف L1-F01 إلى L1-F06. يثبت السجل ما هو معروف عن خط الأساس وحالة النقل لكل وظيفة، ولا يعيد إنشاء المواصفات أو يغيّر اعتماد Layer 1. لم تُستعد النصوص الأصلية من المصادر المتاحة في جولة المراجعة الحالية؛ لذلك تبقى عملية النقل التفصيلي معلّقة حتى استرجاع النص المعتمد ومطابقته.
+بعد استلام سجل المحادثة الكامل، استعيدت المواصفة المتكاملة لـLayer 1 من الأسطر 9381–9774، وسجل الاعتماد الصريح من الأسطر 9777–9827، وتقرير Research Verification & Traceability من الأسطر 9837–10035. نُشرت الملفات: `docs/framework/layer-1/L1_INTEGRATED_FUNCTIONAL_SPECIFICATION_v1.0.md` و`docs/framework/layer-1/L1_RESEARCH_VERIFICATION_TRACEABILITY_v1.0.md`. يوضح سجل `docs/governance/LAYER1_SPECIFICATION_RECOVERY_REGISTER.md` نطاق النقل ومصدره. المصدر يقدم مواصفة متكاملة على مستوى الطبقة، ولا يثبت وجود ست وثائق مستقلة ذات قالب موحد.
 
 ## 4. مخرجات Layer 5 المعتمدة
 
