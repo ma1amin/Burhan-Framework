@@ -33,9 +33,10 @@
 - [L3-F04 | Evidence Strength & Sufficiency Assessment v1.0](L3-F04_EVIDENCE_STRENGTH_AND_SUFFICIENCY_ASSESSMENT_v1.0.md)
 - [L3-F05 | Uncertainty & Confidence Assessment v1.0](L3-F05_UNCERTAINTY_AND_CONFIDENCE_ASSESSMENT_v1.0.md)
 - [Preliminary Architectural Review](L3_PRELIMINARY_ARCHITECTURAL_REVIEW.md)
+- [Integrated Functional Review Draft v0.1](L3_INTEGRATED_FUNCTIONAL_REVIEW_DRAFT_v0.1.md)
 
 ## حالة النقل والمراجعة التكاملية
 
 استعيدت المواصفات الوظيفية الخمس v1.0 من سجل المحادثة، وجميعها معتمدة ومغلقة. كما استعيدت المراجعة المعمارية الأولية المعتمدة التي سبقت استكمال F03–F05.
 
-**المراجعة التكاملية النهائية لمحرك الأدلة عبر الوظائف الخمس لم تُنجز بعد وفق سجل المحادثة.** ويجب أن تفحص واجهات الوظائف، والسجلات المشتركة، وشروط التسليم، ومنع التكرار، ومنطق التقييم التراكمي قبل الانتقال إلى Layer 4.
+**أُعدت مسودة المراجعة التكاملية النهائية v0.1 وهي بانتظار مراجعة المستخدم واعتماد القرارات التكاملية.** لا تزال حالة Layer 3 مفتوحة على مستوى المراجعة التكاملية، ولا يُعد إعداد المسودة اعتماداً أو إغلاقاً. يجب حسم واجهة التسليم إلى Layer 4، ومعالجة المدخلات غير المكتملة في F05، واتساق ترميز السجلات والمخرجات، وتتبع إصدارات المصادر.
