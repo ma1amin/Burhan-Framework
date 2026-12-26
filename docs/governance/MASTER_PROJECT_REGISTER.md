@@ -1,7 +1,7 @@
 # السجل الرئيسي للمشروع | Master Project Register
 
 **معرّف السجل:** MPR-001  
-**الإصدار:** 1.0  
+**الإصدار:** 1.1  
 **تاريخ التحديث:** 2026-12-26  
 **الحالة:** السجل المركزي للمستودع؛ مطابقة المخرجات التاريخية التفصيلية ما زالت مستمرة.
 
@@ -40,16 +40,16 @@
 
 | ID | السجل | الملف | حالة المستودع |
 |---|---|---|---|
-| GOV-01 | Master Project Register | MASTER_PROJECT_REGISTER.md | الإصدار 1.0 |
+| GOV-01 | Master Project Register | MASTER_PROJECT_REGISTER.md | الإصدار 1.1 |
 | GOV-02 | Cross-Reference Map | CROSS_REFERENCE_MAP.md | الإصدار 0.2 |
 | GOV-03 | Vision & Analysis Brief | VISION_ANALYSIS_BRIEF.md | الإصدار 0.2 |
 | GOV-04 | Internal Review Checklist | INTERNAL_REVIEW_CHECKLIST.md | الإصدار 0.2 |
 | GOV-05 | Preventive Review Knowledge Base | PREVENTIVE_REVIEW_KNOWLEDGE_BASE.md | الإصدار 0.2 |
-| GOV-06 | Register Recovery Log | REGISTER_RECOVERY_LOG.md | الإصدار 0.9 |
+| GOV-06 | Register Recovery Log | REGISTER_RECOVERY_LOG.md | الإصدار 1.0 |
 | GOV-07 | Approval Register | APPROVAL_REGISTER.md | الإصدار 0.6 |
-| GOV-08 | Decision Log | DECISION_LOG.md | الإصدار 0.1 |
+| GOV-08 | Decision Log | DECISION_LOG.md | الإصدار 0.2 |
 | GOV-09 | Records & Governance Index | RECORDS_AND_GOVERNANCE.md | الإصدار 0.1 |
-| GOV-10 | Chat-to-Repository Migration Index | CHAT_TO_REPOSITORY_MIGRATION_INDEX.md | الإصدار 0.9 |
+| GOV-10 | Chat-to-Repository Migration Index | CHAT_TO_REPOSITORY_MIGRATION_INDEX.md | الإصدار 1.0 |
 | GOV-11 | Layer 1 Specification Recovery Register | LAYER1_SPECIFICATION_RECOVERY_REGISTER.md | الإصدار 0.2 |
 
 ## 5. كتالوجات الطبقات
