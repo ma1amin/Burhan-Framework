@@ -1,8 +1,8 @@
 # سجل استعادة السجلات | Register Recovery Log
 
 **معرّف السجل:** RRL-001  
-**الإصدار:** 0.4  
-**تاريخ التحديث:** 2026-12-25  
+**الإصدار:** 0.5  
+**تاريخ التحديث:** 2026-12-26  
 **الحالة:** مفتوح.
 
 ## 1. الغرض
@@ -22,7 +22,7 @@
 
 | السجل | ملف المستودع | الحالة الحالية |
 |---|---|---|
-| Master Project Register | MASTER_PROJECT_REGISTER.md | إصدار 0.6 منشور؛ المطابقة التاريخية التفصيلية مستمرة |
+| Master Project Register | MASTER_PROJECT_REGISTER.md | إصدار 0.7 منشور؛ المطابقة التاريخية التفصيلية مستمرة |
 | Cross-Reference Map | CROSS_REFERENCE_MAP.md | إصدار 0.2 منشور؛ مصفوفة الأدبيات التفصيلية مستمرة |
 | Vision & Analysis Brief | VISION_ANALYSIS_BRIEF.md | إصدار 0.2 منشور؛ المطابقة مع النص السابق مستمرة |
 | Internal Review Checklist | INTERNAL_REVIEW_CHECKLIST.md | إصدار 0.2 منشور؛ المطابقة مع النص السابق مستمرة |
@@ -41,17 +41,20 @@
 
 | المخرج | الملف | حالة النقل |
 |---|---|---|
-| Approval Register | APPROVAL_REGISTER.md | إصدار 0.3 منشور؛ تجميع الاعتمادات المعروفة |
+| Approval Register | APPROVAL_REGISTER.md | إصدار 0.4 منشور؛ تجميع الاعتمادات المعروفة |
 | Decision Log | DECISION_LOG.md | تجميع تأسيسي للقرارات المعروفة |
 | Records & Governance Index | RECORDS_AND_GOVERNANCE.md | فهرس حوكمة تأسيسي |
 | Chat-to-Repository Migration Index | CHAT_TO_REPOSITORY_MIGRATION_INDEX.md | فهرس متابعة النقل |
 | Framework Architecture | FRAMEWORK_ARCHITECTURE.md | معمارية عامة للطبقات الخمس |
 | Layer 5 Function & Record Catalog | layer-5/L5_FUNCTION_AND_RECORD_CATALOG.md | نقل أسماء الوظائف الفرعية والسجلات والتمييزات؛ المواصفات التفصيلية لا تزال مطلوبة |
-| Layer 1 Specification Recovery Register | LAYER1_SPECIFICATION_RECOVERY_REGISTER.md | إصدار 0.1 منشور؛ سجل متابعة للوظائف الست، ولم تُستعد النصوص الأصلية من المصادر المتاحة في الجولة الحالية |
+| Layer 1 Integrated Functional Specification | layer-1/L1_INTEGRATED_FUNCTIONAL_SPECIFICATION_v1.0.md | v1.0 Approved and Closed؛ نص المصدر مستعاد |
+| Layer 1 Research Verification & Traceability | layer-1/L1_RESEARCH_VERIFICATION_TRACEABILITY_v1.0.md | Completed and Closed؛ نص المصدر مستعاد |
+| Layer 2 Integrated Functional Specification | layer-2/L2_INTEGRATED_FUNCTIONAL_SPECIFICATION_v1.0.md | v1.0 Approved and Closed؛ نص المصدر مستعاد مع أربع ملاحظات توثيقية محفوظة |
+| Layer 1 Specification Recovery Register | LAYER1_SPECIFICATION_RECOVERY_REGISTER.md | إصدار 0.2 منشور؛ المواصفة المتكاملة وتقرير التحقق البحثي مستعادان من سجل المحادثة الكامل |
 
-## 6. سجل متابعة Layer 1
+## 6. استعادة المواصفات من سجل المحادثة الكامل
 
-تم تسجيل L1-F01 إلى L1-F06 في `LAYER1_SPECIFICATION_RECOVERY_REGISTER.md`. يثبت السجل أسماء الوظائف وحالة الاعتماد التاريخية المعروفة، ويحدد أن النصوص التفصيلية لم تُنقل بعد. عدم ظهور النصوص في الملفات المتاحة لهذه الجولة لا يُعد دليلاً على عدم وجودها في محادثات المشروع. لا يُسمح بتوليد مواصفات بديلة أو استنتاج حقولها من أسماء الوظائف.
+أصبح سجل المحادثة الكامل متاحاً في 2026-12-26، وبناءً عليه استعيدت مواصفة Layer 1 المتكاملة وتقرير التحقق البحثي، ثم مواصفة Layer 2 المتكاملة. ملفاتها ومساراتها موثقة في فهرس نقل المحادثات. استعادة هذه الملفات نقل تاريخي للمحتوى المعتمد، ولا تمثل إعادة تصميم أو إصدار مواصفات جديدة.
 
 ## 7. ضوابط عدم الاستبدال
 
@@ -63,4 +66,4 @@
 
 ## 8. النتيجة الحالية
 
-تم تأسيس مستودع الحوكمة ونقل مجموعة من المعماريات والكتالوجات والقرارات. ما زال النقل التفصيلي ومطابقة السجلات المعتمدة من محادثات المشروع مفتوحاً. هذه الحالة لا تعني فقدان السجلات أو عدم اعتمادها.
+استعيدت من سجل المحادثة الكامل مواصفة Layer 1 المتكاملة وتقرير التحقق البحثي، ومواصفة Layer 2 المتكاملة، ونُشرت في GitHub. يستمر نقل مواصفات الطبقات التالية والسجلات المساندة مع مطابقة كل وثيقة لمصدرها التاريخي.
