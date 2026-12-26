@@ -1,7 +1,7 @@
 # سجل الاعتمادات | Approval Register
 
 **معرّف السجل:** APR-001  
-**الإصدار:** 0.4  
+**الإصدار:** 0.5  
 **الحالة:** سجل تجميعي للاعتمادات المعروفة في سجل المشروع السابق.
 
 ## 1. الغرض
@@ -94,6 +94,12 @@
 - `docs/framework/layer-2/L2_FUNCTION_CATALOG.md`
 - `docs/framework/layer-2/L2_INTEGRATED_FUNCTIONAL_SPECIFICATION_v1.0.md`
 - `docs/framework/layer-3/L3_FUNCTION_CATALOG.md`
+- `docs/framework/layer-3/L3-F01_EVIDENCE_MAPPING_AND_STRUCTURING_v1.0.md`
+- `docs/framework/layer-3/L3-F02_EVIDENCE_QUALITY_APPRAISAL_v1.0.md`
+- `docs/framework/layer-3/L3-F03_EVIDENCE_SYNTHESIS_AND_CONSISTENCY_ASSESSMENT_v1.0.md`
+- `docs/framework/layer-3/L3-F04_EVIDENCE_STRENGTH_AND_SUFFICIENCY_ASSESSMENT_v1.0.md`
+- `docs/framework/layer-3/L3-F05_UNCERTAINTY_AND_CONFIDENCE_ASSESSMENT_v1.0.md`
+- `docs/framework/layer-3/L3_PRELIMINARY_ARCHITECTURAL_REVIEW.md`
 - `docs/framework/layer-4/L4_FUNCTION_CATALOG.md`
 - `docs/framework/layer-5/L5_FUNCTION_AND_RECORD_CATALOG.md`
 - `docs/framework/layer-5/L5_INTEGRATED_FUNCTIONAL_REVIEW.md`
@@ -118,6 +124,12 @@
 
 يسجل مصدر المحادثة اعتماد **Layer 2 | Part 2: Solution & Feasibility Assessment** بصيغتها المتكاملة v1.0، مع خمس وظائف أساسية وستة أقسام معتمدة، واكتمال Research Verification مع الاحتفاظ بأربع ملاحظات توثيقية. الحالة المسجلة: **Approved and Closed**. نُقلت المواصفة إلى `docs/framework/layer-2/L2_INTEGRATED_FUNCTIONAL_SPECIFICATION_v1.0.md`.
 
-## 11. استكمال السجل
+## 11. استعادة مواصفات Layer 3
+
+يسجل مصدر المحادثة اعتماد الوظائف الخمس L3-F01 إلى L3-F05 بإصدار v1.0 وإغلاقها. تم نقل نصوص المواصفات وأقسامها ومراجعاتها التكاملية وسجلات اعتمادها إلى الملفات المدرجة في القسم 7. كما نُقلت المراجعة المعمارية الأولية التي اعتمدت هيكل الوظائف الخمس قبل استكمال F03–F05.
+
+**قيد مهم:** اكتمال الوظائف الخمس لا يعني أن المراجعة التكاملية النهائية لمحرك الأدلة عبر الوظائف الخمس قد أُنجزت. سجل المحادثة يحددها كخطوة معمارية تالية قبل الانتقال إلى Layer 4.
+
+## 12. استكمال السجل
 
 عند نقل أي اعتماد تفصيلي، يضاف مرجع المحادثة أو الرسالة وتاريخ الاعتماد والإصدار ونطاق الاعتماد وأي تعديلات لاحقة. إذا تعذر تحديد التاريخ أو النص بدقة، تترك الخانة غير محسومة بدلاً من التخمين.
