@@ -19,7 +19,7 @@
 | Vision & Analysis Brief | `docs/governance/VISION_ANALYSIS_BRIEF.md` | إصدار 0.2 منشور؛ المطابقة التاريخية مستمرة |
 | Internal Review Checklist | `docs/governance/INTERNAL_REVIEW_CHECKLIST.md` | إصدار 0.2 منشور؛ المطابقة التاريخية مستمرة |
 | Preventive Review Knowledge Base | `docs/governance/PREVENTIVE_REVIEW_KNOWLEDGE_BASE.md` | إصدار 0.2 منشور؛ المطابقة التاريخية مستمرة |
-| Register Recovery Log | `docs/governance/REGISTER_RECOVERY_LOG.md` | إصدار 0.5 منشور |
+| Register Recovery Log | `docs/governance/REGISTER_RECOVERY_LOG.md` | إصدار 0.7 منشور |
 | Approval Register | `docs/governance/APPROVAL_REGISTER.md` | إصدار 0.5 منشور |
 | Decision Log | `docs/governance/DECISION_LOG.md` | إصدار تأسيسي 0.1 منشور |
 | Records & Governance Index | `docs/governance/RECORDS_AND_GOVERNANCE.md` | إصدار تأسيسي 0.1 منشور |
