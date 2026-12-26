@@ -1,7 +1,7 @@
 # سجل استعادة السجلات | Register Recovery Log
 
 **معرّف السجل:** RRL-001  
-**الإصدار:** 0.7  
+**الإصدار:** 0.8  
 **تاريخ التحديث:** 2026-12-26  
 **الحالة:** مفتوح.
 
@@ -22,7 +22,7 @@
 
 | السجل | ملف المستودع | الحالة الحالية |
 |---|---|---|
-| Master Project Register | MASTER_PROJECT_REGISTER.md | إصدار 0.8 منشور؛ المطابقة التاريخية التفصيلية مستمرة |
+| Master Project Register | MASTER_PROJECT_REGISTER.md | إصدار 0.9 منشور؛ المطابقة التاريخية التفصيلية مستمرة |
 | Cross-Reference Map | CROSS_REFERENCE_MAP.md | إصدار 0.2 منشور؛ مصفوفة الأدبيات التفصيلية مستمرة |
 | Vision & Analysis Brief | VISION_ANALYSIS_BRIEF.md | إصدار 0.2 منشور؛ المطابقة مع النص السابق مستمرة |
 | Internal Review Checklist | INTERNAL_REVIEW_CHECKLIST.md | إصدار 0.2 منشور؛ المطابقة مع النص السابق مستمرة |
@@ -52,6 +52,7 @@
 | Layer 2 Integrated Functional Specification | layer-2/L2_INTEGRATED_FUNCTIONAL_SPECIFICATION_v1.0.md | v1.0 Approved and Closed؛ نص المصدر مستعاد مع أربع ملاحظات توثيقية محفوظة |
 | Layer 3 Functional Specifications | layer-3/L3-F01 through L3-F05 | خمس مواصفات v1.0 معتمدة ومغلقة؛ نصوص المصدر والمراجعات واعتماداتها مستعادة |
 | Layer 3 Preliminary Architectural Review | layer-3/L3_PRELIMINARY_ARCHITECTURAL_REVIEW.md | مراجعة معمارية أولية معتمدة؛ المراجعة التكاملية النهائية للمحرك تبقى مفتوحة |
+| Layer 3 Integrated Functional Review Draft | layer-3/L3_INTEGRATED_FUNCTIONAL_REVIEW_DRAFT_v0.1.md | مسودة v0.1 منشورة؛ بانتظار مراجعة المستخدم واعتماد القرارات التكاملية |
 | Layer 1 Specification Recovery Register | LAYER1_SPECIFICATION_RECOVERY_REGISTER.md | إصدار 0.2 منشور؛ المواصفة المتكاملة وتقرير التحقق البحثي مستعادان من سجل المحادثة الكامل |
 
 ## 6. استعادة مواصفات الطبقات من سجل المحادثة الكامل
@@ -68,4 +69,4 @@
 
 ## 8. النتيجة الحالية
 
-استعيدت من سجل المحادثة الكامل مواصفة Layer 1 المتكاملة وتقرير التحقق البحثي، ومواصفة Layer 2 المتكاملة، والمواصفات الوظيفية الخمس لـLayer 3، والمراجعة المعمارية الأولية. نُشرت هذه المخرجات في GitHub. يبقى استكمال المراجعة التكاملية النهائية لمحرك Layer 3 شرطاً قبل الانتقال إلى Layer 4، مع استمرار نقل بقية المخرجات وفق مصادرها التاريخية.
+استعيدت من سجل المحادثة الكامل مواصفة Layer 1 المتكاملة وتقرير التحقق البحثي، ومواصفة Layer 2 المتكاملة، والمواصفات الوظيفية الخمس لـLayer 3، والمراجعة المعمارية الأولية. كما أُعدت مسودة المراجعة التكاملية النهائية لـLayer 3 ونُشرت بصفة Draft v0.1، وتنتظر اعتماد المستخدم. لا تزال المراجعة مفتوحة، ولا يُعد إعداد المسودة إغلاقاً لها.
