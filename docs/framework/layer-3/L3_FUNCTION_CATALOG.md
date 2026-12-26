@@ -25,6 +25,17 @@
 - يجب عدم الخلط بين Evidence Quality وEvidence Strength وEvidence Sufficiency وConfidence.
 - يجب توثيق التناقضات وحدود الأدلة بدلاً من إخفائها عند تركيب النتائج.
 
-## حالة النقل إلى GitHub
+## المواصفات الوظيفية المستعادة
 
-هذا الملف ينقل أسماء الوظائف الخمس وحدود الطبقة المعروفة. لا يمثل استعادة المواصفات التفصيلية v1.0 أو سجلات الوظائف ومخططات بياناتها. يجب نقل المواصفات المعتمدة وسجلاتها تفصيلياً قبل اعتبار عملية النقل مكتملة.
+- [L3-F01 | Evidence Mapping & Structuring v1.0](L3-F01_EVIDENCE_MAPPING_AND_STRUCTURING_v1.0.md)
+- [L3-F02 | Evidence Quality Appraisal v1.0](L3-F02_EVIDENCE_QUALITY_APPRAISAL_v1.0.md)
+- [L3-F03 | Evidence Synthesis & Consistency Assessment v1.0](L3-F03_EVIDENCE_SYNTHESIS_AND_CONSISTENCY_ASSESSMENT_v1.0.md)
+- [L3-F04 | Evidence Strength & Sufficiency Assessment v1.0](L3-F04_EVIDENCE_STRENGTH_AND_SUFFICIENCY_ASSESSMENT_v1.0.md)
+- [L3-F05 | Uncertainty & Confidence Assessment v1.0](L3-F05_UNCERTAINTY_AND_CONFIDENCE_ASSESSMENT_v1.0.md)
+- [Preliminary Architectural Review](L3_PRELIMINARY_ARCHITECTURAL_REVIEW.md)
+
+## حالة النقل والمراجعة التكاملية
+
+استعيدت المواصفات الوظيفية الخمس v1.0 من سجل المحادثة، وجميعها معتمدة ومغلقة. كما استعيدت المراجعة المعمارية الأولية المعتمدة التي سبقت استكمال F03–F05.
+
+**المراجعة التكاملية النهائية لمحرك الأدلة عبر الوظائف الخمس لم تُنجز بعد وفق سجل المحادثة.** ويجب أن تفحص واجهات الوظائف، والسجلات المشتركة، وشروط التسليم، ومنع التكرار، ومنطق التقييم التراكمي قبل الانتقال إلى Layer 4.
