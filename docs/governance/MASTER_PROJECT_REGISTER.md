@@ -45,7 +45,7 @@
 | GOV-03 | Vision & Analysis Brief | VISION_ANALYSIS_BRIEF.md | الإصدار 0.2 |
 | GOV-04 | Internal Review Checklist | INTERNAL_REVIEW_CHECKLIST.md | الإصدار 0.2 |
 | GOV-05 | Preventive Review Knowledge Base | PREVENTIVE_REVIEW_KNOWLEDGE_BASE.md | الإصدار 0.2 |
-| GOV-06 | Register Recovery Log | REGISTER_RECOVERY_LOG.md | الإصدار 0.5 |
+| GOV-06 | Register Recovery Log | REGISTER_RECOVERY_LOG.md | الإصدار 0.7 |
 | GOV-07 | Approval Register | APPROVAL_REGISTER.md | الإصدار 0.5 |
 | GOV-08 | Decision Log | DECISION_LOG.md | الإصدار 0.1 |
 | GOV-09 | Records & Governance Index | RECORDS_AND_GOVERNANCE.md | الإصدار 0.1 |
