@@ -51,8 +51,7 @@
 | Layer 1 Research Verification & Traceability | layer-1/L1_RESEARCH_VERIFICATION_TRACEABILITY_v1.0.md | Completed and Closed؛ نص المصدر مستعاد |
 | Layer 2 Integrated Functional Specification | layer-2/L2_INTEGRATED_FUNCTIONAL_SPECIFICATION_v1.0.md | v1.0 Approved and Closed؛ نص المصدر مستعاد مع أربع ملاحظات توثيقية محفوظة |
 | Layer 3 Functional Specifications | layer-3/L3-F01 through L3-F05 | خمس مواصفات v1.0 معتمدة ومغلقة؛ نصوص المصدر والمراجعات واعتماداتها مستعادة |
-| Layer 3 Preliminary Architectural Review | layer-3/L3_PRELIMINARY_ARCHITECTURAL_REVIEW.md | مراجعة معمارية أولية معتمدة؛ المراجعة التكاملية النهائية للمحرك تبقى مفتوحة |
-| Layer 3 Integrated Functional Review | layer-3/L3_INTEGRATED_FUNCTIONAL_REVIEW_v1.0.md | v1.0 Approved & Closed بتاريخ 2026-12-26؛ ثمانية ضوابط تكاملية معتمدة |
+| Layer 3 Preliminary Architectural Review | layer-3/L3_PRELIMINARY_ARCHITECTURAL_REVIEW.md | مراجعة معمارية أولية معتمدة؛ تلتها مراجعة تكاملية نهائية v1.0 معتمدة ومغلقة |
 | Layer 3 Integrated Functional Review | layer-3/L3_INTEGRATED_FUNCTIONAL_REVIEW_v1.0.md | v1.0 Approved & Closed بتاريخ 2026-12-26؛ ثمانية ضوابط تكاملية معتمدة |
 | Layer 3 Integrated Functional Review Draft | layer-3/L3_INTEGRATED_FUNCTIONAL_REVIEW_DRAFT_v0.1.md | مسودة تاريخية محفوظة؛ استبدلتها النسخة v1.0 المعتمدة |
 | Layer 1 Specification Recovery Register | LAYER1_SPECIFICATION_RECOVERY_REGISTER.md | إصدار 0.2 منشور؛ المواصفة المتكاملة وتقرير التحقق البحثي مستعادان من سجل المحادثة الكامل |
