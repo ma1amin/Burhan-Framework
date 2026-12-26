@@ -1,7 +1,7 @@
 # سجل الاعتمادات | Approval Register
 
 **معرّف السجل:** APR-001  
-**الإصدار:** 0.3  
+**الإصدار:** 0.4  
 **الحالة:** سجل تجميعي للاعتمادات المعروفة في سجل المشروع السابق.
 
 ## 1. الغرض
@@ -89,6 +89,8 @@
 
 هذه ملفات كتالوج وتوثيق تجميعي، ولا تعني نقل المواصفات التفصيلية كاملة:
 - `docs/framework/layer-1/L1_FUNCTION_CATALOG.md`
+- `docs/framework/layer-1/L1_INTEGRATED_FUNCTIONAL_SPECIFICATION_v1.0.md`
+- `docs/framework/layer-1/L1_RESEARCH_VERIFICATION_TRACEABILITY_v1.0.md`
 - `docs/framework/layer-2/L2_FUNCTION_CATALOG.md`
 - `docs/framework/layer-3/L3_FUNCTION_CATALOG.md`
 - `docs/framework/layer-4/L4_FUNCTION_CATALOG.md`
@@ -109,7 +111,7 @@
 
 ## 9. حالة نقل مواصفات Layer 1
 
-الاعتماد التاريخي لـLayer 1 يبقى كما هو: Specification v1.0 Approved | Research Traceability Completed | Closed. أُنشئ سجل متابعة النقل `docs/governance/LAYER1_SPECIFICATION_RECOVERY_REGISTER.md` لتتبع استعادة نصوص L1-F01 إلى L1-F06. سجل المتابعة لا يعيد فتح التصميم ولا يغير الاعتماد؛ كما أن عدم اكتمال النقل إلى GitHub لا ينتقص من الاعتماد التاريخي.
+الاعتماد التاريخي لـLayer 1 محفوظ كما ورد في سجل المحادثة: **Functional Specification v1.0 Approved** بتاريخ 21 ديسمبر 2026، ثم **Research Traceability Completed** و**Layer Closed**. تم نقل المواصفة المتكاملة وتقرير التحقق البحثي إلى GitHub في الملفين المشار إليهما في القسم 7. لا يثبت المصدر وجود ست وثائق مستقلة لكل وظيفة؛ المنقول هو المواصفة المتكاملة على مستوى الطبقة، وتشمل الوظائف الست وحدودها ومخرجاتها وضوابطها.
 
 ## 10. استكمال السجل
 
