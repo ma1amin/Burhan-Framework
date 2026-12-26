@@ -33,10 +33,11 @@
 - [L3-F04 | Evidence Strength & Sufficiency Assessment v1.0](L3-F04_EVIDENCE_STRENGTH_AND_SUFFICIENCY_ASSESSMENT_v1.0.md)
 - [L3-F05 | Uncertainty & Confidence Assessment v1.0](L3-F05_UNCERTAINTY_AND_CONFIDENCE_ASSESSMENT_v1.0.md)
 - [Preliminary Architectural Review](L3_PRELIMINARY_ARCHITECTURAL_REVIEW.md)
-- [Integrated Functional Review Draft v0.1](L3_INTEGRATED_FUNCTIONAL_REVIEW_DRAFT_v0.1.md)
+- [Integrated Functional Review v1.0 | Approved & Closed](L3_INTEGRATED_FUNCTIONAL_REVIEW_v1.0.md)
+- [Historical Review Draft v0.1](L3_INTEGRATED_FUNCTIONAL_REVIEW_DRAFT_v0.1.md)
 
 ## حالة النقل والمراجعة التكاملية
 
 استعيدت المواصفات الوظيفية الخمس v1.0 من سجل المحادثة، وجميعها معتمدة ومغلقة. كما استعيدت المراجعة المعمارية الأولية المعتمدة التي سبقت استكمال F03–F05.
 
-**أُعدت مسودة المراجعة التكاملية النهائية v0.1 وهي بانتظار مراجعة المستخدم واعتماد القرارات التكاملية.** لا تزال حالة Layer 3 مفتوحة على مستوى المراجعة التكاملية، ولا يُعد إعداد المسودة اعتماداً أو إغلاقاً. يجب حسم واجهة التسليم إلى Layer 4، ومعالجة المدخلات غير المكتملة في F05، واتساق ترميز السجلات والمخرجات، وتتبع إصدارات المصادر.
+**المراجعة التكاملية النهائية v1.0 معتمدة ومغلقة على مستوى التصميم الوظيفي.** اعتمدت واجهة التسليم من F04 وF05 إلى Layer 4، وقاعدة التعامل مع مدخلات F05 غير المكتملة، وقاعدة معرفات السجلات والمخرجات دون إعادة ترقيم، وتتبع الإصدارات وأثر التغييرات، والضوابط التكاملية L3-IC-01 إلى L3-IC-08. تبقى المواصفات الوظيفية الخمس v1.0 دون تغيير. الاعتماد لا يعني تنفيذ الاختبارات أو التحقق التجريبي.
