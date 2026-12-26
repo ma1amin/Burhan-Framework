@@ -30,7 +30,7 @@
 | المخرج | الحالة المعتمدة | حالة GitHub |
 |---|---|---|
 | Layer 1 \| Part 1 | ست وظائف؛ Integrated Functional Specification v1.0 Approved and Closed؛ Research Traceability Completed | المواصفة المتكاملة وتقرير التحقق البحثي والكتالوج منشورة؛ مطابقة بيانات المراجع مستمرة |
-| Layer 2 \\| Part 2 | خمس وظائف؛ Integrated Functional Specification v1.0 Approved and Closed؛ Research Verification Completed مع أربع ملاحظات محفوظة | المواصفة المتكاملة والكتالوج منشوران؛ المطابقة الببليوغرافية والملاحظات الأربع مستمرة |
+| Layer 2 \| Part 2 | خمس وظائف؛ Integrated Functional Specification v1.0 Approved and Closed؛ Research Verification Completed مع أربع ملاحظات محفوظة | المواصفة المتكاملة والكتالوج منشوران؛ المطابقة الببليوغرافية والملاحظات الأربع مستمرة |
 | Layer 3 | خمس وظائف؛ المواصفات v1.0 Approved and Closed | كتالوج الوظائف والحدود منشور؛ المواصفات التفصيلية لم تنقل |
 | Layer 4 | خمس وظائف؛ Integrated Functional Review Approved and Closed | كتالوج الوظائف والقرارات الرئيسية منشور؛ المواصفات التفصيلية لم تنقل |
 | Layer 5 | سبع وظائف؛ المواصفات الوظيفية والتكاملية v1.0 Approved and Closed | كتالوج الوظائف والسجلات والمراجعة التكاملية منشورة؛ المواصفات التفصيلية لم تنقل كاملة |
