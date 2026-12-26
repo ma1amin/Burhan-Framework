@@ -1,7 +1,7 @@
 # فهرس نقل مخرجات المحادثات إلى المستودع | Chat-to-Repository Migration Index
 
 **المعرف:** MRI-001  
-**الإصدار:** 0.8  
+**الإصدار:** 0.9  
 **تاريخ الإنشاء:** 2026-12-25  
 **آخر تحديث:** 2026-12-26  
 **الحالة:** قيد التنفيذ.
@@ -14,13 +14,13 @@
 
 | المخرج | مسار GitHub | حالة النقل |
 |---|---|---|
-| Master Project Register | `docs/governance/MASTER_PROJECT_REGISTER.md` | إصدار 0.9 منشور؛ المطابقة التاريخية مستمرة |
+| Master Project Register | `docs/governance/MASTER_PROJECT_REGISTER.md` | إصدار 1.0 منشور؛ المطابقة التاريخية مستمرة |
 | Cross-Reference Map | `docs/governance/CROSS_REFERENCE_MAP.md` | إصدار 0.2 منشور؛ العلاقات الوظيفية موثقة، ومصفوفة الأدبيات التفصيلية مستمرة |
 | Vision & Analysis Brief | `docs/governance/VISION_ANALYSIS_BRIEF.md` | إصدار 0.2 منشور؛ المطابقة التاريخية مستمرة |
 | Internal Review Checklist | `docs/governance/INTERNAL_REVIEW_CHECKLIST.md` | إصدار 0.2 منشور؛ المطابقة التاريخية مستمرة |
 | Preventive Review Knowledge Base | `docs/governance/PREVENTIVE_REVIEW_KNOWLEDGE_BASE.md` | إصدار 0.2 منشور؛ المطابقة التاريخية مستمرة |
-| Register Recovery Log | `docs/governance/REGISTER_RECOVERY_LOG.md` | إصدار 0.7 منشور |
-| Approval Register | `docs/governance/APPROVAL_REGISTER.md` | إصدار 0.5 منشور |
+| Register Recovery Log | `docs/governance/REGISTER_RECOVERY_LOG.md` | إصدار 0.9 منشور |
+| Approval Register | `docs/governance/APPROVAL_REGISTER.md` | إصدار 0.6 منشور |
 | Decision Log | `docs/governance/DECISION_LOG.md` | إصدار تأسيسي 0.1 منشور |
 | Records & Governance Index | `docs/governance/RECORDS_AND_GOVERNANCE.md` | إصدار تأسيسي 0.1 منشور |
 | Migration Index | `docs/governance/CHAT_TO_REPOSITORY_MIGRATION_INDEX.md` | إصدار 0.7 منشور |
@@ -31,7 +31,7 @@
 |---|---|---|
 | Layer 1 \| Part 1 | ست وظائف؛ Integrated Functional Specification v1.0 Approved and Closed؛ Research Traceability Completed | المواصفة المتكاملة وتقرير التحقق البحثي والكتالوج منشورة؛ مطابقة بيانات المراجع مستمرة |
 | Layer 2 \| Part 2 | خمس وظائف؛ Integrated Functional Specification v1.0 Approved and Closed؛ Research Verification Completed مع أربع ملاحظات محفوظة | المواصفة المتكاملة والكتالوج منشوران؛ المطابقة الببليوغرافية والملاحظات الأربع مستمرة |
-| Layer 3 | خمس مواصفات وظيفية v1.0 Approved and Closed؛ مراجعة معمارية أولية معتمدة | المواصفات الخمس والمراجعة المعمارية الأولية ومسودة المراجعة التكاملية v0.1 منشورة؛ الاعتماد النهائي للمراجعة ما زال معلقاً |
+| Layer 3 | خمس مواصفات وظيفية v1.0 ومراجعة تكاملية v1.0 Approved & Closed؛ مراجعة معمارية أولية معتمدة | المواصفات الخمس والمراجعتان المعمارية والتكاملية النهائية منشورة؛ الاختبارات العملية لم تنفذ |
 | Layer 4 | خمس وظائف؛ Integrated Functional Review Approved and Closed | كتالوج الوظائف والقرارات الرئيسية منشور؛ المواصفات التفصيلية لم تنقل |
 | Layer 5 | سبع وظائف؛ المواصفات الوظيفية والتكاملية v1.0 Approved and Closed | كتالوج الوظائف والسجلات والمراجعة التكاملية منشورة؛ المواصفات التفصيلية لم تنقل كاملة |
 
@@ -47,7 +47,7 @@
 
 استعيدت المواصفات الخمس L3-F01 إلى L3-F05 من سجل المحادثة الكامل ونُقلت إلى ملفاتها المستقلة في `docs/framework/layer-3/`. كل مواصفة تشمل الأقسام الستة ومراجعتها التكاملية وسجل اعتمادها كما ورد في المصدر. كما نُقلت المراجعة المعمارية الأولية المعتمدة من الأسطر 18033–18146.
 
-يذكر المصدر أن الخطوة التالية بعد اعتماد المواصفات الخمس هي المراجعة التكاملية النهائية لمحرك الأدلة. أُعدت مسودة جديدة لهذه المراجعة في `docs/framework/layer-3/L3_INTEGRATED_FUNCTIONAL_REVIEW_DRAFT_v0.1.md`. وهي مسودة تحليلية مبنية على المواصفات المستعادة، وليست اعتماداً سابقاً أو قراراً تكاملياً نافذاً. تنتظر مراجعة المستخدم واعتماد القرارات الواردة فيها قبل إصدار v1.0.
+بعد نقل المواصفات الخمس والمراجعة المعمارية الأولية، أُعدت المراجعة التكاملية النهائية واعتمدها المستخدم بتاريخ 26 ديسمبر 2026 بإصدار v1.0. نُشرت في `docs/framework/layer-3/L3_INTEGRATED_FUNCTIONAL_REVIEW_v1.0.md`. وتشمل قرارات الواجهات، والتعامل مع المدخلات غير المكتملة، ومعرفات السجلات، وتتبع الإصدارات، والضوابط L3-IC-01 إلى L3-IC-08. حُفظت مسودة v0.1 السابقة لأغراض الأثر التاريخي. الاعتماد تصميمي ولا يمثل تنفيذ الاختبارات أو التحقق التجريبي.
 
 ## 4. مخرجات Layer 5 المعتمدة
 
