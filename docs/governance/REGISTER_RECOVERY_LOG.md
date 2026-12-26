@@ -1,7 +1,7 @@
 # سجل استعادة السجلات | Register Recovery Log
 
 **معرّف السجل:** RRL-001  
-**الإصدار:** 0.6  
+**الإصدار:** 0.7  
 **تاريخ التحديث:** 2026-12-26  
 **الحالة:** مفتوح.
 
@@ -22,7 +22,7 @@
 
 | السجل | ملف المستودع | الحالة الحالية |
 |---|---|---|
-| Master Project Register | MASTER_PROJECT_REGISTER.md | إصدار 0.7 منشور؛ المطابقة التاريخية التفصيلية مستمرة |
+| Master Project Register | MASTER_PROJECT_REGISTER.md | إصدار 0.8 منشور؛ المطابقة التاريخية التفصيلية مستمرة |
 | Cross-Reference Map | CROSS_REFERENCE_MAP.md | إصدار 0.2 منشور؛ مصفوفة الأدبيات التفصيلية مستمرة |
 | Vision & Analysis Brief | VISION_ANALYSIS_BRIEF.md | إصدار 0.2 منشور؛ المطابقة مع النص السابق مستمرة |
 | Internal Review Checklist | INTERNAL_REVIEW_CHECKLIST.md | إصدار 0.2 منشور؛ المطابقة مع النص السابق مستمرة |
@@ -41,7 +41,7 @@
 
 | المخرج | الملف | حالة النقل |
 |---|---|---|
-| Approval Register | APPROVAL_REGISTER.md | إصدار 0.4 منشور؛ تجميع الاعتمادات المعروفة |
+| Approval Register | APPROVAL_REGISTER.md | إصدار 0.5 منشور؛ تجميع الاعتمادات المعروفة |
 | Decision Log | DECISION_LOG.md | تجميع تأسيسي للقرارات المعروفة |
 | Records & Governance Index | RECORDS_AND_GOVERNANCE.md | فهرس حوكمة تأسيسي |
 | Chat-to-Repository Migration Index | CHAT_TO_REPOSITORY_MIGRATION_INDEX.md | فهرس متابعة النقل |
@@ -50,6 +50,8 @@
 | Layer 1 Integrated Functional Specification | layer-1/L1_INTEGRATED_FUNCTIONAL_SPECIFICATION_v1.0.md | v1.0 Approved and Closed؛ نص المصدر مستعاد |
 | Layer 1 Research Verification & Traceability | layer-1/L1_RESEARCH_VERIFICATION_TRACEABILITY_v1.0.md | Completed and Closed؛ نص المصدر مستعاد |
 | Layer 2 Integrated Functional Specification | layer-2/L2_INTEGRATED_FUNCTIONAL_SPECIFICATION_v1.0.md | v1.0 Approved and Closed؛ نص المصدر مستعاد مع أربع ملاحظات توثيقية محفوظة |
+| Layer 3 Functional Specifications | layer-3/L3-F01 through L3-F05 | خمس مواصفات v1.0 معتمدة ومغلقة؛ نصوص المصدر والمراجعات واعتماداتها مستعادة |
+| Layer 3 Preliminary Architectural Review | layer-3/L3_PRELIMINARY_ARCHITECTURAL_REVIEW.md | مراجعة معمارية أولية معتمدة؛ المراجعة التكاملية النهائية للمحرك تبقى مفتوحة |
 | Layer 1 Specification Recovery Register | LAYER1_SPECIFICATION_RECOVERY_REGISTER.md | إصدار 0.2 منشور؛ المواصفة المتكاملة وتقرير التحقق البحثي مستعادان من سجل المحادثة الكامل |
 
 ## 6. استعادة مواصفات الطبقات من سجل المحادثة الكامل
@@ -66,4 +68,4 @@
 
 ## 8. النتيجة الحالية
 
-استعيدت من سجل المحادثة الكامل مواصفة Layer 1 المتكاملة وتقرير التحقق البحثي، ومواصفة Layer 2 المتكاملة، ونُشرت في GitHub. يستمر نقل مواصفات الطبقات التالية والسجلات المساندة مع مطابقة كل وثيقة لمصدرها التاريخي.
+استعيدت من سجل المحادثة الكامل مواصفة Layer 1 المتكاملة وتقرير التحقق البحثي، ومواصفة Layer 2 المتكاملة، والمواصفات الوظيفية الخمس لـLayer 3، والمراجعة المعمارية الأولية. نُشرت هذه المخرجات في GitHub. يبقى استكمال المراجعة التكاملية النهائية لمحرك Layer 3 شرطاً قبل الانتقال إلى Layer 4، مع استمرار نقل بقية المخرجات وفق مصادرها التاريخية.
