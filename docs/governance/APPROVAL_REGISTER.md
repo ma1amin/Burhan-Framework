@@ -1,7 +1,7 @@
 # سجل الاعتمادات | Approval Register
 
 **معرّف السجل:** APR-001  
-**الإصدار:** 0.5  
+**الإصدار:** 0.6  
 **الحالة:** سجل تجميعي للاعتمادات المعروفة في سجل المشروع السابق.
 
 ## 1. الغرض
@@ -14,7 +14,7 @@
 |---|---|---|---|
 | APR-L1 | Layer 1 | Problem & Opportunity Foundation | Specification v1.0 Approved | Research Traceability Completed | Closed | الوظائف الست |
 | APR-L2 | Layer 2 | Solution & Feasibility Assessment | Integrated Specification Approved | Closed | الوظائف الخمس |
-| APR-L3 | Layer 3 | Evidence & Validation Engine | Five Functional Specifications v1.0 Approved | Closed | الوظائف الخمس |
+| APR-L3 | Layer 3 | Evidence & Validation Engine | Five Functional Specifications v1.0 Approved & Closed; Integrated Functional Review v1.0 Approved & Closed on 2026-12-26 | Closed | الوظائف الخمس والمراجعة التكاملية والضوابط L3-IC-01 إلى L3-IC-08 |
 | APR-L4 | Layer 4 | Decision Assessment | Five Functions Approved & Closed | Integrated Functional Review Approved | الوظائف الخمس |
 | APR-L5 | Layer 5 | Decision Tracking & Reassessment | Seven Functional Specifications v1.0 Approved & Closed | Integrated Functional Specification v1.0 Approved | الوظائف السبع |
 
@@ -100,6 +100,8 @@
 - `docs/framework/layer-3/L3-F04_EVIDENCE_STRENGTH_AND_SUFFICIENCY_ASSESSMENT_v1.0.md`
 - `docs/framework/layer-3/L3-F05_UNCERTAINTY_AND_CONFIDENCE_ASSESSMENT_v1.0.md`
 - `docs/framework/layer-3/L3_PRELIMINARY_ARCHITECTURAL_REVIEW.md`
+- `docs/framework/layer-3/L3_INTEGRATED_FUNCTIONAL_REVIEW_v1.0.md`
+- `docs/framework/layer-3/L3_INTEGRATED_FUNCTIONAL_REVIEW_DRAFT_v0.1.md` (historical draft)
 - `docs/framework/layer-4/L4_FUNCTION_CATALOG.md`
 - `docs/framework/layer-5/L5_FUNCTION_AND_RECORD_CATALOG.md`
 - `docs/framework/layer-5/L5_INTEGRATED_FUNCTIONAL_REVIEW.md`
@@ -130,6 +132,12 @@
 
 **قيد مهم:** اكتمال الوظائف الخمس لا يعني أن المراجعة التكاملية النهائية لمحرك الأدلة عبر الوظائف الخمس قد أُنجزت. سجل المحادثة يحددها كخطوة معمارية تالية قبل الانتقال إلى Layer 4.
 
-## 12. استكمال السجل
+## 12. اعتماد المراجعة التكاملية النهائية لـLayer 3
+
+بتاريخ 26 ديسمبر 2026، اعتمد المستخدم **Layer 3 | Integrated Functional Review v1.0** وأغلقها على مستوى التصميم الوظيفي. شمل الاعتماد قرارات الواجهات بين F04/F05 وLayer 4، ومعالجة نقص المدخلات في F05، والمحافظة على معرفات السجلات القائمة مع اعتماد قاعدة مرجعية موحدة للربط، وتتبع إصدارات المصادر وأثر التغييرات، والضوابط L3-IC-01 إلى L3-IC-08. لا يعد هذا الاعتماد تنفيذاً أو اختباراً عملياً أو إثباتاً تجريبياً.
+
+المرجع: `docs/framework/layer-3/L3_INTEGRATED_FUNCTIONAL_REVIEW_v1.0.md`.
+
+## 13. استكمال السجل
 
 عند نقل أي اعتماد تفصيلي، يضاف مرجع المحادثة أو الرسالة وتاريخ الاعتماد والإصدار ونطاق الاعتماد وأي تعديلات لاحقة. إذا تعذر تحديد التاريخ أو النص بدقة، تترك الخانة غير محسومة بدلاً من التخمين.
