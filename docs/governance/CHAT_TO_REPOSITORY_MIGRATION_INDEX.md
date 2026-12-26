@@ -1,7 +1,7 @@
 # فهرس نقل مخرجات المحادثات إلى المستودع | Chat-to-Repository Migration Index
 
 **المعرف:** MRI-001  
-**الإصدار:** 0.6  
+**الإصدار:** 0.7  
 **تاريخ الإنشاء:** 2026-12-25  
 **آخر تحديث:** 2026-12-26  
 **الحالة:** قيد التنفيذ.
@@ -14,16 +14,16 @@
 
 | المخرج | مسار GitHub | حالة النقل |
 |---|---|---|
-| Master Project Register | `docs/governance/MASTER_PROJECT_REGISTER.md` | إصدار 0.7 منشور؛ المطابقة التاريخية مستمرة |
+| Master Project Register | `docs/governance/MASTER_PROJECT_REGISTER.md` | إصدار 0.8 منشور؛ المطابقة التاريخية مستمرة |
 | Cross-Reference Map | `docs/governance/CROSS_REFERENCE_MAP.md` | إصدار 0.2 منشور؛ العلاقات الوظيفية موثقة، ومصفوفة الأدبيات التفصيلية مستمرة |
 | Vision & Analysis Brief | `docs/governance/VISION_ANALYSIS_BRIEF.md` | إصدار 0.2 منشور؛ المطابقة التاريخية مستمرة |
 | Internal Review Checklist | `docs/governance/INTERNAL_REVIEW_CHECKLIST.md` | إصدار 0.2 منشور؛ المطابقة التاريخية مستمرة |
 | Preventive Review Knowledge Base | `docs/governance/PREVENTIVE_REVIEW_KNOWLEDGE_BASE.md` | إصدار 0.2 منشور؛ المطابقة التاريخية مستمرة |
 | Register Recovery Log | `docs/governance/REGISTER_RECOVERY_LOG.md` | إصدار 0.5 منشور |
-| Approval Register | `docs/governance/APPROVAL_REGISTER.md` | إصدار 0.4 منشور |
+| Approval Register | `docs/governance/APPROVAL_REGISTER.md` | إصدار 0.5 منشور |
 | Decision Log | `docs/governance/DECISION_LOG.md` | إصدار تأسيسي 0.1 منشور |
 | Records & Governance Index | `docs/governance/RECORDS_AND_GOVERNANCE.md` | إصدار تأسيسي 0.1 منشور |
-| Migration Index | `docs/governance/CHAT_TO_REPOSITORY_MIGRATION_INDEX.md` | إصدار 0.6 منشور |
+| Migration Index | `docs/governance/CHAT_TO_REPOSITORY_MIGRATION_INDEX.md` | إصدار 0.7 منشور |
 
 ## 3. معمارية الطبقات والكتالوجات الوظيفية
 
@@ -31,7 +31,7 @@
 |---|---|---|
 | Layer 1 \| Part 1 | ست وظائف؛ Integrated Functional Specification v1.0 Approved and Closed؛ Research Traceability Completed | المواصفة المتكاملة وتقرير التحقق البحثي والكتالوج منشورة؛ مطابقة بيانات المراجع مستمرة |
 | Layer 2 \| Part 2 | خمس وظائف؛ Integrated Functional Specification v1.0 Approved and Closed؛ Research Verification Completed مع أربع ملاحظات محفوظة | المواصفة المتكاملة والكتالوج منشوران؛ المطابقة الببليوغرافية والملاحظات الأربع مستمرة |
-| Layer 3 | خمس وظائف؛ المواصفات v1.0 Approved and Closed | كتالوج الوظائف والحدود منشور؛ المواصفات التفصيلية لم تنقل |
+| Layer 3 | خمس مواصفات وظيفية v1.0 Approved and Closed؛ مراجعة معمارية أولية معتمدة | المواصفات الخمس والمراجعة المعمارية الأولية منشورة؛ المراجعة التكاملية النهائية للمحرك لم تنجز بعد |
 | Layer 4 | خمس وظائف؛ Integrated Functional Review Approved and Closed | كتالوج الوظائف والقرارات الرئيسية منشور؛ المواصفات التفصيلية لم تنقل |
 | Layer 5 | سبع وظائف؛ المواصفات الوظيفية والتكاملية v1.0 Approved and Closed | كتالوج الوظائف والسجلات والمراجعة التكاملية منشورة؛ المواصفات التفصيلية لم تنقل كاملة |
 
@@ -42,6 +42,12 @@
 ### 3.2 استعادة المواصفة المتكاملة لـLayer 2
 
 استعيدت المواصفة المتكاملة لـLayer 2 من الأسطر 12927–13729 في سجل المحادثة، واعتماد المستخدم من الأسطر 13731–13747. نُشرت في `docs/framework/layer-2/L2_INTEGRATED_FUNCTIONAL_SPECIFICATION_v1.0.md`. تتضمن الوظائف الخمس والأقسام الستة وResearch Verification & Traceability. سجّل المصدر أربع ملاحظات توثيقية محفوظة بعد الاعتماد؛ لا تُعد هذه الملاحظات إلغاءً للاعتماد أو فتحاً للطبقة.
+
+### 3.3 استعادة مواصفات Layer 3
+
+استعيدت المواصفات الخمس L3-F01 إلى L3-F05 من سجل المحادثة الكامل ونُقلت إلى ملفاتها المستقلة في `docs/framework/layer-3/`. كل مواصفة تشمل الأقسام الستة ومراجعتها التكاملية وسجل اعتمادها كما ورد في المصدر. كما نُقلت المراجعة المعمارية الأولية المعتمدة من الأسطر 18033–18146.
+
+يذكر المصدر صراحة أن الخطوة التالية بعد اعتماد المواصفات الخمس هي المراجعة التكاملية النهائية لمحرك الأدلة، لفحص الواجهات والسجلات المشتركة وشروط التسليم ومنع التكرار ومنطق التقييم التراكمي، وذلك قبل الانتقال إلى Layer 4. هذه المراجعة لم تُسجل في المقتطف التاريخي المتاح كعمل منجز.
 
 ## 4. مخرجات Layer 5 المعتمدة
 
