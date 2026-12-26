@@ -1,7 +1,7 @@
 # فهرس نقل مخرجات المحادثات إلى المستودع | Chat-to-Repository Migration Index
 
 **المعرف:** MRI-001  
-**الإصدار:** 0.9  
+**الإصدار:** 1.0  
 **تاريخ الإنشاء:** 2026-12-25  
 **آخر تحديث:** 2026-12-26  
 **الحالة:** قيد التنفيذ.
@@ -14,16 +14,16 @@
 
 | المخرج | مسار GitHub | حالة النقل |
 |---|---|---|
-| Master Project Register | `docs/governance/MASTER_PROJECT_REGISTER.md` | إصدار 1.0 منشور؛ المطابقة التاريخية مستمرة |
+| Master Project Register | `docs/governance/MASTER_PROJECT_REGISTER.md` | إصدار 1.1 منشور؛ المطابقة التاريخية مستمرة |
 | Cross-Reference Map | `docs/governance/CROSS_REFERENCE_MAP.md` | إصدار 0.2 منشور؛ العلاقات الوظيفية موثقة، ومصفوفة الأدبيات التفصيلية مستمرة |
 | Vision & Analysis Brief | `docs/governance/VISION_ANALYSIS_BRIEF.md` | إصدار 0.2 منشور؛ المطابقة التاريخية مستمرة |
 | Internal Review Checklist | `docs/governance/INTERNAL_REVIEW_CHECKLIST.md` | إصدار 0.2 منشور؛ المطابقة التاريخية مستمرة |
 | Preventive Review Knowledge Base | `docs/governance/PREVENTIVE_REVIEW_KNOWLEDGE_BASE.md` | إصدار 0.2 منشور؛ المطابقة التاريخية مستمرة |
-| Register Recovery Log | `docs/governance/REGISTER_RECOVERY_LOG.md` | إصدار 0.9 منشور |
+| Register Recovery Log | `docs/governance/REGISTER_RECOVERY_LOG.md` | إصدار 1.0 منشور |
 | Approval Register | `docs/governance/APPROVAL_REGISTER.md` | إصدار 0.6 منشور |
-| Decision Log | `docs/governance/DECISION_LOG.md` | إصدار تأسيسي 0.1 منشور |
+| Decision Log | `docs/governance/DECISION_LOG.md` | إصدار 0.2 منشور؛ يتضمن DEC-021 |
 | Records & Governance Index | `docs/governance/RECORDS_AND_GOVERNANCE.md` | إصدار تأسيسي 0.1 منشور |
-| Migration Index | `docs/governance/CHAT_TO_REPOSITORY_MIGRATION_INDEX.md` | إصدار 0.7 منشور |
+| Migration Index | `docs/governance/CHAT_TO_REPOSITORY_MIGRATION_INDEX.md` | إصدار 1.0 منشور |
 
 ## 3. معمارية الطبقات والكتالوجات الوظيفية
 
