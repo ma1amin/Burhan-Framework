@@ -17,6 +17,7 @@
 - [Layer 1 Integrated Functional Specification v1.0](framework/layer-1/L1_INTEGRATED_FUNCTIONAL_SPECIFICATION_v1.0.md)
 - [Layer 1 Research Verification & Traceability v1.0](framework/layer-1/L1_RESEARCH_VERIFICATION_TRACEABILITY_v1.0.md)
 - [Layer 2 Function Catalog](framework/layer-2/L2_FUNCTION_CATALOG.md)
+- [Layer 2 Integrated Functional Specification v1.0](framework/layer-2/L2_INTEGRATED_FUNCTIONAL_SPECIFICATION_v1.0.md)
 - [Layer 3 Function Catalog](framework/layer-3/L3_FUNCTION_CATALOG.md)
 - [Layer 4 Function Catalog](framework/layer-4/L4_FUNCTION_CATALOG.md)
 - [Layer 5 Function & Record Catalog](framework/layer-5/L5_FUNCTION_AND_RECORD_CATALOG.md)
