@@ -87,7 +87,7 @@
 
 ## 7. مخرجات منقولة إلى GitHub
 
-هذه ملفات كتالوج وتوثيق تجميعي، ولا تعني نقل المواصفات التفصيلية كاملة:
+تضم القائمة كتالوجات ومواصفات متكاملة مستعادة من المحادثة؛ ويحدد اسم كل ملف ونطاقه ما إذا كان كتالوجاً أو مواصفة تفصيلية:
 - `docs/framework/layer-1/L1_FUNCTION_CATALOG.md`
 - `docs/framework/layer-1/L1_INTEGRATED_FUNCTIONAL_SPECIFICATION_v1.0.md`
 - `docs/framework/layer-1/L1_RESEARCH_VERIFICATION_TRACEABILITY_v1.0.md`
